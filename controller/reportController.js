@@ -5,41 +5,7 @@ const CustomerSchema = require("../model/customer_schema");
 
 
 
-// report 
 
-// const Totalreport = async (req, res) => {
-//   try {
-//     // Fetch last 3 records in ServiceBillingSchema
-//     const TotalServices = await ServiceBillingSchema.find()
-//       .sort({ createdAt: -1 }) // Assuming there's a 'createdAt' field
-
-
-//     // Fetch last 2 records in ProductbillingSchema
-//     const TotalProducts = await ProductbillingSchema.find()
-//       .sort({ createdAt: -1 }) // Assuming there's a 'createdAt' field
-
-//     // Sending both responses in a single variable
-//     const final = [...TotalServices, ...TotalProducts];
-
-//     const sortedArray = final.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
-    
-//     sortedArray.forEach(item => {
-//   item.total = parseFloat(item.total); // Convert total to a number if it's a string
-// });
-
-// // Calculate the overall total
-// const overallTotal = sortedArray.reduce((acc, item) => acc + item.total, 0);
-
-
-//     res.status(200).json({
-//       sortedArray:sortedArray,
-//                          });
-//   } catch (error) {
-//     res.status(500).json({ error: error.message });
-
-//   }
-
-// }
 // Report - only recent 50 by default
 const Totalreport = async (req, res) => {
   try {
@@ -76,10 +42,7 @@ const Totalreport = async (req, res) => {
       filters.customer_phone = { $regex: req.query.customer_phone, $options: "i" };
       ignorePagination = true;
     }
-    if (req.query.gender) {
-      filters.gender = { $regex: req.query.gender, $options: "i" };
-      ignorePagination = true;
-    }
+   
 
     // Date filters
     if (req.query.startDate && req.query.endDate) {
