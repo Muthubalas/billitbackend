@@ -1,0 +1,7 @@
+Date,Invoice No,Service Name,Item Qty,Quantity,Discount,GST,Service Price,Amount,Sub Total,Total,Customer Name,Customer Phone,Source,Staff Name,Ref No,Payment Mode
+31-12-2021,SINV003434,Men Haircut - Regular,1,200,0,0,200,200,200,200,pavithra,8072498295,,Isthakar,,Card
+31-12-2021,SINV003435,Men Haircut - Regular,1,200,0,0,200,200,200,200,bona,9488789664,,Isthakar,,Cash
+31-12-2021,SINV003436,Threading - Eyebrow,1,40,0,0,40,40,40,40,bona,9488789664,,SASIKALA,,Cash
+31-12-2021,SINV003437,Facial - Wine Mild,1,1500,0,0,1500,1500,1500,1500,bona,9488789664,,SASIKALA,,Cash
+31-12-2021,SINV003438,De -Tan - Full  Face,1,600,0,0,600,600,600,600,bona,9488789664,,SASIKALA,,Cash
+31-12-2021,SINV003439,Smoothening / Straightening - Matrix,1,3400,0,0,3400,3400,3400,3400,gaythri,8428555868,,Nandhini,,Cash

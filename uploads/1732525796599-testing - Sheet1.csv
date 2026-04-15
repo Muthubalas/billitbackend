@@ -1,0 +1,3 @@
+Date,Invoice No,Service Name,Item Qty,Quantity,Discount,GST,Service Price,Amount,Sub Total,Total,Customer Name,Customer Phone,Source,Staff Name,Ref No,Payment Mode
+2021-12-31,SINV003434,Men Haircut - Regular,1,200,0,0,200,200,200,200,pavithra,8072498295,,Isthakar,,Card
+2021-12-31,SINV003435,Men Haircut - Regular,1,200,0,0,200,200,200,200,bona,9488789664,,Isthakar,,Cash

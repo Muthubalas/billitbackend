@@ -1,0 +1,990 @@
+Date,Invoice No,Service Name,Quantity,Service Price,Discount,,Sub Total,Total,Amount,Customer Name,Customer Phone,Staff Name,Payment Mode
+,,,,,,,,,,,,,
+2023-07-31,SINV005780,Facial - Golden Glow,1,300,0,0,300,300,300,sunill,9710305066,Rizwan,Card
+2023-07-31,SINV005781,Facial - Fruit facial,1,550,0,0,550,550,550,sunill,9710305066,Rizwan,Cash
+2023-07-31,SINV005782,Facial - Fruit facial,1,850,0,0,850,850,850,sunill,9710305066,Reshma,Cash
+2023-07-31,SINV005783,Men Combo 1499,1,700,0,0,700,700,700,prince,9865681924,Rizwan,Card
+2023-07-31,SINV005784,Layercut,1,850,0,0,850,850,850,abirranai,9600038151,Samjana,Card
+2023-07-31,SINV005785,Hair Wash,1,300,0,0,300,300,300,rajmohan,9176629577,Reshma,Cash
+2023-07-31,SINV005786,Layercut & Highlights,1,2419,0,0,2419,2419,2419,indhu mathi,7845143585,Samjana,Card
+2023-07-31,SINV005787,keratin Treatment,1,2000,0,0,2000,2000,2000,vinothini,7904528169,Rizwan,Card
+2023-07-31,SINV005788,keratin Treatment,1,2000,0,0,2000,2000,2000,vinothini,7904528169,Dinesh,Card
+2023-07-31,SINV005789,Threading - Eyebrow,2,50,0,0,100,100,100,bibitn,8086921339,Uma,Card
+2023-07-31,SINV005790,U Haircut,1,400,0,0,400,400,400,grace,9043882571,Reshma,Card
+2023-07-31,SINV005791,V Haircut,1,550,0,0,550,550,550,grace,9043882571,Uma,Card
+2023-07-31,SINV005792,Smoothening / Straightening - Matrix,1,1750,0,0,1750,1750,1750,ashwini,8122351551,Samjana,Card
+2023-07-31,SINV005793,Smoothening / Straightening - Matrix,1,1750,0,0,1750,1750,1750,ashwini,8122351551,Reshma,Card
+2023-07-31,SINV005794,Beard Design,1,150,0,0,150,150,150,ashwini,8122351551,Rizwan,Card
+2023-07-31,SINV005795,Smoothening / Straightening - Loreal,1,2000,0,0,2000,2000,2000,anbuarasi,9150148632,Dinesh,Card
+2023-07-31,SINV005796,Smoothening / Straightening - Loreal,1,2000,0,0,2000,2000,2000,anbuarasi,9150148632,Rizwan,Card
+2023-07-31,SINV005797,Threading - Eyebrow,1,50,0,0,50,50,50,monisha,8807085749,Uma,Cash
+2023-07-31,SINV005798,Layercut & Highlights,1,1500,0,0,1500,1500,1500,shyamala,8925653785,Dinesh,Cash
+2023-07-30,SINV005799,Men Haircut - Regular,1,250,0,0,250,250,250,rano,7558144518,Sidhant,Cash
+2023-07-30,SINV005800,Hair spa (Cream Head Massage),1,1450,0,0,1450,1450,1450,kaviya,8015037950,Reshma,Card
+2023-07-30,SINV005801,Beard Design,1,150,0,0,150,150,150,Hari Abishek,6381265521,Sidhant,Card
+2023-07-30,SINV005802,Men Haircut - Regular,1,250,0,0,250,250,250,Hari Abishek,6381265521,Sidhant,Card
+2023-07-30,SINV005803,Men Haircut - Regular,1,400,0,0,400,400,400,tamil,9943270939,Rizwan,Card
+2023-07-30,SINV005804,Threading - Eyebrow,1,100,0,0,100,100,100,sandhya,7418505328,Uma,Cash
+2023-07-30,SINV005805,Layercut,1,700,0,0,700,700,700,snavia,8925441678,Reshma,Cash
+2023-07-30,SINV005806,Men Haircut - Regular,1,250,0,0,250,250,250,semthuran,9650017748,Dinesh,Card
+2023-07-30,SINV005807,Men Haircut - Regular,1,250,0,0,250,250,250,nizmal,9360862688,Sidhant,Card
+2023-07-30,SINV005808,Threading - Eyebrow,1,90,0,0,90,90,90,priya,9646315309,Reshma,Card
+2023-07-30,SINV005809,Men Haircut - Regular,1,250,0,0,250,250,250,swapnla,7829599487,Dinesh,Card
+2023-07-30,SINV005810,Smoothening / Straightening - Matrix,1,1500,0,0,1500,1500,1500,reshma,9677137794,Rizwan,Card
+2023-07-30,SINV005811,Smoothening / Straightening - Matrix,1,1500,0,0,1500,1500,1500,reshma,9677137794,Dinesh,Card
+2023-07-30,SINV005812,Layercut & Highlights,1,2500,0,0,2500,2500,2500,kuttyma,8098492358,Reshma,Card
+2023-07-30,SINV005813,Layercut,1,800,0,0,800,800,800,monisha,8939977296,Sidhant,Card
+2023-07-30,SINV005814,Layercut,1,800,0,0,800,800,800,balasundari,8489468009,Sidhant,Card
+2023-07-30,SINV005815,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,p iswarya,9025082678,Rizwan,Card
+2023-07-30,SINV005816,keratin Treatment,1,1400,0,0,1400,1400,1400,tanisha,702866519,Uma,Card
+2023-07-30,SINV005817,keratin Treatment,1,1400,0,0,1400,1400,1400,tanisha,702866519,Samjana,Card
+2023-07-30,SINV005818,Threading - Chin,1,40,0,0,40,40,40,LAVANIYA,9677245179,Uma,Cash
+2023-07-30,SINV005819,Threading - Eyebrow,1,50,0,0,50,50,50,LAVANIYA,9677245179,Uma,Cash
+2023-07-30,SINV005820,Men Haircut - Regular,1,250,0,0,250,250,250,LAVANIYA,9677245179,Dinesh,Cash
+2023-07-29,SINV005821,Layercut & Highlights,1,1000,0,0,1000,1000,1000,marshi,8667429951,Sidhant,Card
+2023-07-29,SINV005822,Hair spa - Loreal / Schwarzkopf - Upto Neck,1,1500,0,0,1500,1500,1500,srimathi,9159600742,Reshma,Card
+2023-07-29,SINV005823,Layercut & Highlights,1,500,0,0,500,500,500,lavanya,8939338046,Dinesh,Card
+2023-07-29,SINV005824,Layercut & Highlights,1,2000,0,0,2000,2000,2000,lavanya,8939338046,Dinesh,Cash
+2023-07-29,SINV005825,Threading - Eyebrow,1,50,0,0,50,50,50,jeenu,8903746395,Reshma,Card
+2023-07-29,SINV005826,Threading - Eyebrow,1,50,0,0,50,50,50,saikirthana,9493871652,Uma,Card
+2023-07-29,SINV005827,Threading - Eyebrow,1,50,0,0,50,50,50,saikirthana,9493871652,Reshma,Card
+2023-07-29,SINV005828,Threading - Eyebrow,1,50,0,0,50,50,50,ranjeet,9602392372,Reshma,Cash
+2023-07-29,SINV005829,Smoothening / Straightening - Loreal,1,2000,0,0,2000,2000,2000,shalini,9345568002,Uma,Cash
+2023-07-29,SINV005830,Smoothening / Straightening - Loreal,1,2000,0,0,2000,2000,2000,shalini,9345568002,Rizwan,Cash
+2023-07-29,SINV005831,keratin Treatment,1,1400,0,0,1400,1400,1400,padmavaphy,9043992292,Samjana,Cash
+2023-07-29,SINV005832,keratin Treatment,1,1400,0,0,1400,1400,1400,padmavaphy,9043992292,Sidhant,Cash
+2023-07-29,SINV005833,Layercut & Highlights,1,2500,0,0,2500,2500,2500,swetha,7358474008,Reshma,Card
+2023-07-29,SINV005834,Keraboost Treatment,1,3000,0,0,3000,3000,3000,yokesh,9940206303,Samjana,Cash
+2023-07-29,SINV005835,Keraboost Treatment,1,3000,0,0,3000,3000,3000,yokesh,9940206303,Sidhant,Cash
+2023-07-29,SINV005836,Threading - Eyebrow,1,90,0,0,90,90,90,hema,8056712914,Uma,Card
+2023-07-29,SINV005837,Layercut & Highlights,1,1499,0,0,1499,1499,1499,hema,8056712914,Sidhant,Card
+2023-07-29,SINV005838,Men Haircut - Regular,1,250,0,0,250,250,250,ananthi,9841010340,Dinesh,Card
+2023-07-29,SINV005839,Men Haircut - Regular,1,250,0,0,250,250,250,ananthi,9841010340,Rizwan,Card
+2023-07-29,SINV005840,Hair spa (Cream Head Massage),1,1000,0,0,1000,1000,1000,kanimhzi,9710353884,Rizwan,Card
+2023-07-29,SINV005841,Layercut & Highlights,1,4000,0,0,4000,4000,4000,kanimhzi,9710353884,Dinesh,Card
+2023-07-29,SINV005842,V Haircut,1,500,0,0,500,500,500,magalakshmi,7358430986,Dinesh,Card
+2023-07-29,SINV005843,Layercut & Highlights,1,2550,0,0,2550,2550,2550,anu priya,8137091909,Reshma,Card
+2023-07-29,SINV005844,Men Haircut - Regular,1,250,0,0,250,250,250,hari babu,9710692722,Rizwan,Card
+2023-07-29,SINV005845,Beard Design,1,150,0,0,150,150,150,harish kumar,7788993530,Rizwan,Card
+2023-07-29,SINV005846,Men Haircut - Regular,1,400,0,0,400,400,400,rama,9962930058,Dinesh,Card
+2023-07-28,SINV005847,Men Haircut - Regular,1,400,0,0,400,400,400,muna,9597865006,Rizwan,Card
+2023-07-28,SINV005848,Smoothening / Straightening - Matrix,1,1400,0,0,1400,1400,1400,rajmohan,9176629577,Samjana,Cash
+2023-07-28,SINV005849,Smoothening / Straightening - Matrix,1,1400,0,0,1400,1400,1400,rajmohan,9176629577,Reshma,Cash
+2023-07-28,SINV005850,Threading - Eyebrow,1,50,0,0,50,50,50,staffi,9176521245,Uma,Card
+2023-07-28,SINV005851,Facial - Fruit facial,1,900,0,0,900,900,900,kumara,9884520335,Uma,Card
+2023-07-28,SINV005852,Men Haircut - Regular,1,250,0,0,250,250,250,manikandan,9003205474,Rizwan,Card
+2023-07-28,SINV005853,Threading - Eyebrow,1,100,0,0,100,100,100,maria,9498850878,Uma,Card
+2023-07-28,SINV005854,Layercut,1,800,0,0,800,800,800,maria,9498850878,Samjana,Card
+2023-07-27,SINV005855,keratin Treatment,1,4000,0,0,4000,4000,4000,naga sukanya,6369473558,Sidhant,Card
+2023-07-27,SINV005856,keratin Treatment,1,2000,0,0,2000,2000,2000,kowsaya,9840220579,Samjana,Cash
+2023-07-27,SINV005857,keratin Treatment,1,2000,0,0,2000,2000,2000,kowsaya,9840220579,Reshma,Cash
+2023-07-27,SINV005858,Threading - Jawline,1,290,0,0,290,290,290,Jothi,9597157741,Uma,Cash
+2023-07-27,SINV005859,Threading - Eyebrow,1,50,0,0,50,50,50,arua,8754281889,Reshma,Card
+2023-07-27,SINV005860,Threading - Eyebrow,1,50,0,0,50,50,50,pavithar,9080384506,Uma,Card
+2023-07-27,SINV005861,Threading - Eyebrow,1,50,0,0,50,50,50,pavithar,9080384506,Uma,Card
+2023-07-27,SINV005862,Layercut & Highlights,1,2500,0,0,2500,2500,2500,priya,9962050622,Sidhant,Card
+2023-07-27,SINV005863,Paraffin Pedicure,1,900,0,0,900,900,900,rachita,8787634389,Uma,Card
+2023-07-27,SINV005864,Layercut & Highlights,1,1500,0,0,1500,1500,1500,monica,9791091066,Dinesh,Card
+2023-07-27,SINV005865,Threading - Eyebrow,1,50,0,0,50,50,50,selvaraj,7610917219,Reshma,Cash
+2023-07-26,SINV005866,Hair Wash,1,300,0,0,300,300,300,kowsi,9360879003,Uma,Card
+2023-07-26,SINV005867,Men Haircut - Regular,1,250,0,0,250,250,250,Pushkar,7004099138,Sidhant,Card
+2023-07-26,SINV005868,Men Haircut - Regular,1,250,0,0,250,250,250,Pushkar,7004099138,Dinesh,Card
+2023-07-26,SINV005869,Threading - Eyebrow,1,50,0,0,50,50,50,anusree s,9965845220,Uma,Card
+2023-07-26,SINV005870,Threading - Eyebrow,2,50,0,0,100,100,100,Vaidhagi,8220962109,Uma,Card
+2023-07-25,SINV005871,Beard Design,1,150,0,0,150,150,150,nisha,7358347296,Sidhant,Card
+2023-07-25,SINV005872,Threading - Eyebrow,1,100,0,0,100,100,100,priya,8925210554,Reshma,Cash
+2023-07-25,SINV005873,Hair spa - Loreal / Schwarzkopf - Upto shoulder,1,800,0,0,800,800,800,yamina,7639454387,Reshma,Card
+2023-07-25,SINV005874,Threading - Eyebrow,1,50,0,0,50,50,50,yamina,7639454387,Reshma,Card
+2023-07-25,SINV005875,Men Haircut - Regular,1,250,0,0,250,250,250,Sivashankar,8525891333,Rizwan,Card
+2023-07-25,SINV005876,Beard Design,1,150,0,0,150,150,150,Sivashankar,8525891333,Rizwan,Card
+2023-07-25,SINV005877,Threading - Eyebrow,2,50,0,0,100,100,100,Vaidhagi,8220962109,Uma,Card
+2023-07-25,SINV005878,DE-TAN,1,500,0,0,500,500,500,ali,6381249754,Samjana,Cash
+2023-07-25,SINV005879,Hair spa - Loreal / Schwarzkopf - Below Waist,1,2500,0,0,2500,2500,2500,viswa,8680059645,Reshma,Cash
+2023-07-25,SINV005880,Layercut & Highlights,1,2500,0,0,2500,2500,2500,anu,9994203658,Reshma,Card
+2023-07-25,SINV005881,Men Combo - 699,1,750,0,0,750,750,750,savia,8122884436,Rizwan,Cash
+2023-07-24,SINV005882,Global Colour - Men -  Ammonia,1,800,0,0,800,800,800,swetha,7200972917,Rizwan,Card
+2023-07-24,SINV005883,Men Haircut - Regular,1,400,0,0,400,400,400,swetha,7200972917,Rizwan,Card
+2023-07-24,SINV005884,Men Haircut - Regular,1,400,0,0,400,400,400,ashik,9042934535,Rizwan,Card
+2023-07-24,SINV005885,Smoothening / Straightening - Matrix,1,1400,0,0,1400,1400,1400,ramya,6381039177,Reshma,Cash
+2023-07-24,SINV005886,Smoothening / Straightening - Matrix,1,1400,0,0,1400,1400,1400,ramya,6381039177,Imran,Cash
+2023-07-24,SINV005887,Facial - Aroma facial,1,750,0,0,750,750,750,bhavami,8925782858,Uma,Cash
+2023-07-24,SINV005888,Smoothening / Straightening - Loreal,1,2500,0,0,2500,2500,2500,esther,9361700224,Samjana,Card
+2023-07-24,SINV005889,Smoothening / Straightening - Loreal,1,1000,0,0,1000,1000,1000,esther,9361700224,Samjana,Cash
+2023-07-24,SINV005890,keratin Treatment,1,2800,0,0,2800,2800,2800,vidhya,9080174466,Dinesh,Card
+2023-07-23,SINV005891,Men Haircut - Regular,1,400,0,0,400,400,400,ali,6381249754,Rizwan,Card
+2023-07-23,SINV005892,Layercut & Highlights,1,2700,0,0,2700,2700,2700,sana,7305834822,Sidhant,Card
+2023-07-23,SINV005893,Threading - Eyebrow,1,90,0,0,90,90,90,mod safeeullh,9840579510,Uma,Card
+2023-07-23,SINV005894,Men COMBO - 499,1,300,0,0,300,300,300,mod safeeullh,9840579510,Rizwan,Card
+2023-07-23,SINV005895,Paraffin Manicure,1,500,0,0,500,500,500,mod safeeullh,9840579510,Uma,Card
+2023-07-23,SINV005896,Layercut & Highlights,1,1000,0,0,1000,1000,1000,avanthika,8637679312,Dinesh,Card
+2023-07-23,SINV005897,Layercut & Highlights,1,1499,0,0,1499,1499,1499,avanthika,8637679312,Dinesh,Cash
+2023-07-23,SINV005898,Beard Design,1,150,0,0,150,150,150,sae vanam,9597675679,Imran,Card
+2023-07-23,SINV005899,Smoothening / Straightening - Loreal,1,1000,0,0,1000,1000,1000,keethi,9384132794,Dinesh,Card
+2023-07-23,SINV005900,Smoothening / Straightening - Loreal,1,3000,0,0,3000,3000,3000,keethi,9384132794,Shakib,Cash
+2023-07-23,SINV005901,Layercut & Highlights,1,2500,0,0,2500,2500,2500,kaishnapriya,8939277741,Reshma,Cash
+2023-07-23,SINV005902,Keraboost Treatment,1,3000,0,0,3000,3000,3000,karthick,9344168716,Samjana,Card
+2023-07-23,SINV005903,Keraboost Treatment,1,3000,0,0,3000,3000,3000,karthick,9344168716,Dinesh,Card
+2023-07-23,SINV005904,Facial - Skin Lightening,1,3000,0,0,3000,3000,3000,viswa,8680059645,Uma,Cash
+2023-07-23,SINV005905,Layercut,1,800,0,0,800,800,800,saranya,8072062721,Sidhant,Card
+2023-07-23,SINV005906,Men Haircut - Regular,1,400,0,0,400,400,400,RAM SANKAR,8531957585,Dinesh,Card
+2023-07-23,SINV005907,Men Haircut - Regular,1,250,0,0,250,250,250,prabu,8754422133,Imran,Card
+2023-07-22,SINV005908,Smoothening / Straightening - Schwarzkopf,1,2500,0,0,2500,2500,2500,philomina,9944461978,Imran,Card
+2023-07-22,SINV005909,Smoothening / Straightening - Schwarzkopf,1,2500,0,0,2500,2500,2500,philomina,9944461978,Samjana,Card
+2023-07-22,SINV005910,Smoothening / Straightening - Loreal,1,2000,0,0,2000,2000,2000,philomina,9944461978,Sidhant,Card
+2023-07-22,SINV005911,Smoothening / Straightening - Loreal,1,2000,0,0,2000,2000,2000,philomina,9944461978,Dinesh,Card
+2023-07-22,SINV005912,De-Tan - Full  Arms,1,700,0,0,700,700,700,philomina,9944461978,Sidhant,Card
+2023-07-22,SINV005913,Layercut,1,800,0,0,800,800,800,mina,8190975595,Sidhant,Card
+2023-07-22,SINV005914,Paraffin Pedicure,1,1300,0,0,1300,1300,1300,priya,9790212272,Uma,Card
+2023-07-22,SINV005915,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,kanimozhi,8098060331,Samjana,Card
+2023-07-22,SINV005916,Threading - Eyebrow,1,50,0,0,50,50,50,sanmithi,8610648677,Reshma,Card
+2023-07-22,SINV005917,Hair Wash,1,300,0,0,300,300,300,ali,6381249754,Reshma,Card
+2023-07-22,SINV005918,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,nisha,7358347296,Reshma,Card
+2023-07-22,SINV005919,keratin Treatment,1,2000,0,0,2000,2000,2000,nandhini,9841094505,Dinesh,Card
+2023-07-22,SINV005920,keratin Treatment,1,2000,0,0,2000,2000,2000,nandhini,9841094505,Sidhant,Card
+2023-07-22,SINV005921,Smoothening / Straightening - Matrix,1,2000,0,0,2000,2000,2000,stefi,6382197337,Rizwan,Cash
+2023-07-22,SINV005922,Hair Wash,1,350,0,0,350,350,350,KANCHII,7904181629,Dinesh,Cash
+2023-07-22,SINV005923,Hair spa - Loreal / Schwarzkopf - Upto Neck,1,1000,0,0,1000,1000,1000,elakiya,9042786990,Uma,Cash
+2023-07-22,SINV005924,Men Haircut - Regular,1,250,0,0,250,250,250,kalai,8344432073,Imran,Card
+2023-07-22,SINV005925,Threading - Eyebrow,1,50,0,0,50,50,50,nagalakshmi,7708866930,Reshma,Card
+2023-07-22,SINV005926,Threading - Forehead,1,40,0,0,40,40,40,nagalakshmi,7708866930,Reshma,Card
+2023-07-21,SINV005927,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,rashka,8610864087,Sidhant,Card
+2023-07-21,SINV005928,Threading - Eyebrow,2,50,0,0,100,100,100,ratki,8788705460,Reshma,Cash
+2023-07-21,SINV005929,Threading - Eyebrow,1,50,0,0,50,50,50,dheepika,9047916818,Uma,Card
+2023-07-21,SINV005930,Threading - Eyebrow,1,50,0,0,50,50,50,dheepika,9047916818,Uma,Card
+2023-07-21,SINV005931,Smoothening / Straightening - Loreal,1,1200,0,0,1200,1200,1200,priya,7200105743,Samjana,Card
+2023-07-21,SINV005932,Smoothening / Straightening - Loreal,1,2800,0,0,2800,2800,2800,priya,7200105743,Samjana,Cash
+2023-07-21,SINV005933,Waxing - Full Front / Back,1,850,0,0,850,850,850,fahinmo,8939312654,Uma,Card
+2023-07-21,SINV005934,V Haircut,1,350,0,0,350,350,350,fahinmo,8939312654,Samjana,Card
+2023-07-21,SINV005935,Hair Wash,1,550,0,0,550,550,550,sanjana,9092872268,Samjana,Card
+2023-07-21,SINV005936,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,viswa,8680059645,Reshma,Cash
+2023-07-21,SINV005937,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,kowsi,9360879003,Dinesh,Card
+2023-07-21,SINV005938,Hair Wash,1,300,0,0,300,300,300,Anu,7904676624,Uma,Cash
+2023-07-21,SINV005939,Men Haircut - Regular,1,400,0,0,400,400,400,ganel,9790938888,Imran,Card
+2023-07-21,SINV005940,Men Haircut - Regular,1,250,0,0,250,250,250,tarun,9346188879,Imran,Card
+2023-07-20,SINV005941,Threading - Eyebrow,1,50,0,0,50,50,50,jenifr,7010886192,Reshma,Card
+2023-07-20,SINV005942,Threading - Eyebrow,1,50,0,0,50,50,50,SAVITRI,7795701053,Uma,Cash
+2023-07-20,SINV005943,Facial - De-tan facial,1,1150,0,0,1150,1150,1150,mamta,9791481682,Uma,Card
+2023-07-20,SINV005944,Smoothening / Straightening - Matrix,1,2000,0,0,2000,2000,2000,BOOMIKA,9087572787,Uma,Card
+2023-07-20,SINV005945,Smoothening / Straightening - Matrix,1,2000,0,0,2000,2000,2000,BOOMIKA,9087572787,Imran,Card
+2023-07-20,SINV005946,Hair spa - Loreal / Schwarzkopf - Upto Neck,1,800,0,0,800,800,800,madhu,9176315682,Reshma,Card
+2023-07-20,SINV005947,keratin Treatment,1,5000,0,0,5000,5000,5000,PARPAP,9841415998,Sidhant,Card
+2023-07-20,SINV005948,Layercut & Highlights,1,2000,0,0,2000,2000,2000,ABINAYA,9360240701,Reshma,Card
+2023-07-20,SINV005949,MATRIX SHAMPOO,1,65,0,0,65,65,65,ali,6381249754,Rizwan,Card
+2023-07-20,SINV005950,MATRIX SHAMPOO,1,500,0,0,500,500,500,ali,6381249754,Rizwan,Cash
+2023-07-19,SINV005951,keratin Treatment,1,4000,0,0,4000,4000,4000,Shalani,9962764990,Rizwan,Card
+2023-07-19,SINV005952,Threading - Eyebrow,1,50,0,0,50,50,50,ali,6381249754,Uma,Card
+2023-07-19,SINV005953,Smoothening / Straightening - Loreal,1,2000,0,0,2000,2000,2000,poorinma,9344717414,Dinesh,Cash
+2023-07-19,SINV005954,Smoothening / Straightening - Loreal,1,2000,0,0,2000,2000,2000,poorinma,9344717414,Sidhant,Cash
+2023-07-19,SINV005955,MATRIX SHAMPOO,1,3230,0,0,3230,3230,3230,Shalani,9962764990,Rizwan,Card
+2023-07-19,SINV005956,package,1,900,0,0,900,900,900,Shalani,9962764990,Uma,Card
+2023-07-19,SINV005957,Beard Design,1,150,0,0,150,150,150,aaksh,7845737796,Rizwan,Card
+2023-07-19,SINV005958,Smoothening / Straightening - Matrix,1,3000,0,0,3000,3000,3000,jancy,8825950816,Uma,Card
+2023-07-19,SINV005959,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,kumesi,7338811402,Samjana,Card
+2023-07-19,SINV005960,keratin Treatment,1,2800,0,0,2800,2800,2800,sumantha,9791103275,Rizwan,Cash
+2023-07-19,SINV005961,keratin Treatment,1,2500,0,0,2500,2500,2500,ishu,9363302656,Dinesh,Card
+2023-07-19,SINV005962,keratin Treatment,1,2000,0,0,2000,2000,2000,ishu,9363302656,Sidhant,Card
+2023-07-19,SINV005963,keratin Treatment,1,3000,0,0,3000,3000,3000,kaviya,9047373390,Uma,Card
+2023-07-19,SINV005964,keratin Treatment,1,3000,0,0,3000,3000,3000,kaviya,9047373390,Samjana,Card
+2023-07-19,SINV005965,Men Haircut - Regular,1,400,0,0,400,400,400,kavin,8344888894,Imran,Card
+2023-07-18,SINV005966,Hair spa - Loreal/Schwarzkopf - Below Shoulder,1,1500,0,0,1500,1500,1500,Shalani,9962764990,Reshma,Card
+2023-07-18,SINV005967,keratin Treatment,1,4000,0,0,4000,4000,4000,Shalani,9962764990,Samjana,Card
+2023-07-18,SINV005968,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,Shalani,9962764990,Dinesh,Card
+2023-07-18,SINV005969,Global Colour - Women- IGORA ROYAL - Belo waist,1,3500,0,0,3500,3500,3500,prithika,9363242591,Rizwan,Card
+2023-07-18,SINV005970,Hair spa - Loreal / Schwarzkopf - Upto shoulder,1,800,0,0,800,800,800,deelip,9620534334,Dinesh,Card
+2023-07-18,SINV005971,Massage - Head massage (wash) women,1,650,0,0,650,650,650,raj,9003435989,Imran,Card
+2023-07-18,SINV005972,Waxing - Bikini Line,1,600,0,0,600,600,600,PRITHE,9345401619,Reshma,Cash
+2023-07-18,SINV005973,Massage - Head massage (wash) women,1,500,0,0,500,500,500,sandham,9841277079,Rizwan,Card
+2023-07-18,SINV005974,Threading - Eyebrow,1,50,0,0,50,50,50,SARANYA,6380620218,Reshma,Card
+2023-07-18,SINV005975,Hair Wash,1,300,0,0,300,300,300,shthya priya,9360794277,Reshma,Cash
+2023-07-17,SINV005976,Men Combo - 699,1,700,0,0,700,700,700,kanna,8939664296,Dinesh,Card
+2023-07-17,SINV005977,Layercut,1,800,0,0,800,800,800,ASHWINI,8105014723,Sidhant,Card
+2023-07-17,SINV005978,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,uma,9094343513,Reshma,Cash
+2023-07-17,SINV005979,V Haircut,1,450,0,0,450,450,450,theethihaa,7094696256,Dinesh,Card
+2023-07-17,SINV005980,Layercut,1,850,0,0,850,850,850,nivetha,7448937048,Sidhant,Card
+2023-07-17,SINV005981,Threading - Forehead,1,40,0,0,40,40,40,jaya,6374723879,Uma,Card
+2023-07-17,SINV005982,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,aarcha,9496124459,Samjana,Card
+2023-07-17,SINV005983,Threading - Eyebrow,1,150,0,0,150,150,150,priyanshi,7906593391,Uma,Cash
+2023-07-17,SINV005984,Hair Wash,1,300,0,0,300,300,300,Nandhini,8072359815,Dinesh,Card
+2023-07-16,SINV005985,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,r.sangeetha,8610345032,Rizwan,Card
+2023-07-16,SINV005986,Beard Design,1,150,0,0,150,150,150,priyanshi,7906593391,Dinesh,Cash
+2023-07-16,SINV005987,Men Haircut - Regular,1,250,0,0,250,250,250,arthi,6382847033,Imran,Card
+2023-07-16,SINV005988,Layercut,1,800,0,0,800,800,800,arthi,6382847033,Dinesh,Card
+2023-07-16,SINV005989,Men COMBO - 499,1,499,0,0,499,499,499,aro,9626408518,Rizwan,Card
+2023-07-16,SINV005990,Hair spa - Loreal / Schwarzkopf - Below Waist,1,900,0,0,900,900,900,pallabi,8658598068,Reshma,Card
+2023-07-16,SINV005991,Men Combo 1499,1,1200,0,0,1200,1200,1200,danesh,9994284721,Dinesh,Card
+2023-07-16,SINV005992,Layercut & Highlights,1,2500,0,0,2500,2500,2500,LEKHA,9344711679,Sidhant,Card
+2023-07-16,SINV005993,Keraboost Treatment,1,6000,0,0,6000,6000,6000,anjaaly,8925650437,Reshma,Card
+2023-07-16,SINV005994,Masage - Back,1,500,0,0,500,500,500,ali,6381249754,Imran,Card
+2023-07-16,SINV005995,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,dharani,6382641826,Dinesh,Card
+2023-07-16,SINV005996,keratin Treatment,1,4000,0,0,4000,4000,4000,varsha,6374472686,Samjana,Card
+2023-07-16,SINV005997,Smoothening / Straightening - Loreal,1,3500,0,0,3500,3500,3500,prathiba,9941099470,Rizwan,Cash
+2023-07-16,SINV005998,Men Haircut - Regular,1,250,0,0,250,250,250,geewan,9871925771,Imran,Card
+2023-07-16,SINV005999,Layercut & Highlights,1,2500,0,0,2500,2500,2500,kavya,9620231166,Sidhant,Card
+2023-07-16,SINV006000,Men Combo 1499,1,700,0,0,700,700,700,Vishnu,9566479951,Imran,Card
+2023-07-16,SINV006001,MATRIX SHAMPOO,1,1235,0,0,1235,1235,1235,ali,6381249754,Rizwan,Cash
+2023-07-16,SINV006002,Threading - Eyebrow,2,50,0,0,100,100,100,madhu,9952955152,Reshma,Cash
+2023-07-16,SINV006003,Layercut,1,800,0,0,800,800,800,madhu,9952955152,Sidhant,Cash
+2023-07-16,SINV006004,Threading - Eyebrow,1,50,0,0,50,50,50,sakti,6379233811,Reshma,Cash
+2023-07-16,SINV006005,keratin Treatment,1,4000,0,0,4000,4000,4000,alisha,9150262339,Samjana,Card
+2023-07-16,SINV006006,Men Haircut - Regular,1,200,0,0,200,200,200,Sanjiv,9791279771,Imran,Card
+2023-07-16,SINV006007,Massage - Head massage (wash) women,1,500,0,0,500,500,500,Sanjiv,9791279771,Rizwan,Card
+2023-07-16,SINV006008,Facial - Fruit facial,1,600,0,0,600,600,600,dhruva,9789988482,Dinesh,Card
+2023-07-16,SINV006009,Men Haircut - Regular,1,250,0,0,250,250,250,dhruva,9789988482,Dinesh,Card
+2023-07-16,SINV006010,Men Haircut - Regular,1,400,0,0,400,400,400,vipiu paudey,7208093022,Imran,Card
+2023-07-15,SINV006011,Men Haircut - Regular,1,300,0,0,300,300,300,sarnya,8838442006,Rizwan,Card
+2023-07-15,SINV006012,Layercut & Highlights,1,1499,0,0,1499,1499,1499,sarnya,8838442006,Sidhant,Card
+2023-07-15,SINV006013,Men Haircut - Regular,1,250,0,0,250,250,250,subu,8220695336,Dinesh,Card
+2023-07-15,SINV006014,Smoothening / Straightening - Loreal,1,4500,0,0,4500,4500,4500,janani,8056096212,Rizwan,Card
+2023-07-15,SINV006015,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,priya,7550232804,Dinesh,Card
+2023-07-15,SINV006016,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,priyanka,7358031307,Sidhant,Cash
+2023-07-15,SINV006017,Layercut,1,1100,0,0,1100,1100,1100,lakshmi,7904929662,Reshma,Card
+2023-07-15,SINV006018,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,shthya priya,9360794277,Reshma,Cash
+2023-07-15,SINV006019,keratin Treatment,1,3500,0,0,3500,3500,3500,suhbulakshuni,7845636863,Samjana,Card
+2023-07-15,SINV006020,Keraboost Treatment,1,3000,0,0,3000,3000,3000,jensireni,8610376349,Samjana,Card
+2023-07-15,SINV006021,Keraboost Treatment,1,3000,0,0,3000,3000,3000,jensireni,8610376349,Dinesh,Card
+2023-07-15,SINV006022,keratin Treatment,1,4000,0,0,4000,4000,4000,chinmyee,8249716299,Sidhant,Card
+2023-07-15,SINV006023,Layercut,1,200,0,0,200,200,200,saharmila,9445214275,Rizwan,Cash
+2023-07-15,SINV006024,Men Haircut - Regular,1,250,0,0,250,250,250,raja,9894644419,Imran,Card
+2023-07-15,SINV006025,Men Haircut - Regular,1,300,0,0,300,300,300,senthil,9600038834,Imran,Card
+2023-07-14,SINV006026,Men Haircut - Regular,1,400,0,0,400,400,400,vikas,6383505445,Shakib,Card
+2023-07-14,SINV006027,V Haircut,1,400,0,0,400,400,400,ali,6381249754,Samjana,Cash
+2023-07-14,SINV006028,Waxing - Bikini Line,1,300,0,0,300,300,300,ali,6381249754,Reshma,Cash
+2023-07-14,SINV006029,Paraffin Pedicure,1,550,0,0,550,550,550,satdha,9080506396,Uma,Cash
+2023-07-14,SINV006030,MATRIX SHAMPOO,1,30,0,0,30,30,30,farzana,9171363606,Rizwan,Cash
+2023-07-14,SINV006031,Threading - Eyebrow,1,50,0,0,50,50,50,dbavami,720033850,Uma,Cash
+2023-07-14,SINV006032,Women Combo 999,1,640,0,0,640,640,640,arua,8754281889,Uma,Card
+2023-07-14,SINV006033,MATRIX SHAMPOO,1,1200,0,0,1200,1200,1200,farzana,9171363606,Rizwan,Card
+2023-07-14,SINV006034,Smoothening / Straightening - Matrix,1,1300,0,0,1300,1300,1300,farzana,9171363606,Samjana,Card
+2023-07-14,SINV006035,Smoothening / Straightening - Matrix,1,2000,0,0,2000,2000,2000,farzana,9171363606,Samjana,Cash
+2023-07-14,SINV006036,Layercut & Highlights,1,2500,0,0,2500,2500,2500,vishalni,8939700242,Sidhant,Card
+2023-07-14,SINV006037,Hair Wash,1,50,0,0,50,50,50,janani,8056096212,Uma,Card
+2023-07-14,SINV006038,Hair Wash,1,200,0,0,200,200,200,janani,8056096212,Samjana,Card
+2023-07-14,SINV006039,Hair Wash,1,350,0,0,350,350,350,janani,8056096212,Imran,Card
+2023-07-14,SINV006040,Layercut & Highlights,1,2500,0,0,2500,2500,2500,janani,8056096212,Rizwan,Card
+2023-07-14,SINV006041,Paraffin Manicure,1,500,0,0,500,500,500,uma,9884585155,Uma,Card
+2023-07-14,SINV006042,keratin Treatment,1,4000,0,0,4000,4000,4000,uma,9884585155,Reshma,Card
+2023-07-14,SINV006043,Hair Wash,1,350,0,0,350,350,350,prathna,9840572760,Samjana,Card
+2023-07-14,SINV006044,Threading - Forehead,1,50,0,0,50,50,50,prathna,9840572760,Uma,Card
+2023-07-14,SINV006045,Men Haircut - Regular,1,250,0,0,250,250,250,sivsh,9597424713,Shakib,Card
+2023-07-14,SINV006046,Men Haircut - Regular,1,400,0,0,400,400,400,iryanshu,7023759872,Imran,Card
+2023-07-14,SINV006047,Layercut,1,800,0,0,800,800,800,ratna,7449009953,Samjana,Card
+2023-07-13,SINV006048,Layercut & Highlights,1,2500,0,0,2500,2500,2500,kumar,6925119228,Sidhant,Cash
+2023-07-13,SINV006049,Men Haircut - Regular,1,400,0,0,400,400,400,nirmala,9952613291,Rizwan,Card
+2023-07-13,SINV006050,Layercut & Highlights,1,800,0,0,800,800,800,nirmala,9952613291,Rizwan,Card
+2023-07-13,SINV006051,Fringe / Bangs,1,150,0,0,150,150,150,Priya,9360328152,Uma,Card
+2023-07-13,SINV006052,Threading - Eyebrow,1,50,0,0,50,50,50,abe,8754466480,Uma,Card
+2023-07-13,SINV006053,Threading - Eyebrow,1,50,0,0,50,50,50,Angel,7823932817,Uma,Card
+2023-07-13,SINV006054,Fringe / Bangs,1,150,0,0,150,150,150,Angel,7823932817,Rizwan,Card
+2023-07-13,SINV006055,Smoothening / Straightening - Matrix,1,4000,0,0,4000,4000,4000,Nithaisha,6383891991,Sidhant,Card
+2023-07-13,SINV006056,keratin Treatment,1,4000,0,0,4000,4000,4000,Vinitha,8754172949,Sidhant,Card
+2023-07-13,SINV006057,Smoothening / Straightening - Matrix,1,2799,0,0,2799,2799,2799,Nandhini,8072359815,Sidhant,Multiple
+2023-07-13,SINV006058,Pedicure Regular,1,799,0,0,799,799,799,sherly,8637466811,Uma,Card
+2023-07-13,SINV006059,bootox,1,4000,0,0,4000,4000,4000,sherly,8637466811,Rizwan,Card
+2023-07-13,SINV006060,Keraboost Treatment,1,6000,0,0,6000,6000,6000,Anu,7904676624,Rizwan,Cash
+2023-07-13,SINV006061,Threading - Eyebrow,1,50,0,0,50,50,50,prithi,6383425251,Uma,Card
+2023-07-13,SINV006062,Threading - Eyebrow,1,50,0,0,50,50,50,nithya,8939586784,Uma,Card
+2023-07-12,SINV006063,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,dikialasmi,9361412841,Sidhant,Card
+2023-07-12,SINV006064,Layercut,1,850,0,0,850,850,850,sowmiya,9944879084,Rizwan,Cash
+2023-07-12,SINV006065,Layercut,1,1000,0,0,1000,1000,1000,sowmiya,9944879084,Sidhant,Card
+2023-07-12,SINV006066,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,yamini,7305941704,Samjana,Card
+2023-07-12,SINV006067,Threading - Eyebrow,1,50,0,0,50,50,50,rajkumar,8089908512,Uma,Cash
+2023-07-12,SINV006068,Men Haircut - Regular,1,400,0,0,400,400,400,Umanath,7708332021,Rizwan,Card
+2023-07-12,SINV006069,Smoothening / Straightening - Matrix,1,150,0,0,150,150,150,ambivami,6379353082,Rizwan,Cash
+2023-07-12,SINV006070,Smoothening / Straightening - Matrix,1,2700,0,0,2700,2700,2700,ambivami,6379353082,Rizwan,Card
+2023-07-12,SINV006071,Layercut & Highlights,1,1500,0,0,1500,1500,1500,swetha,8608151715,Samjana,Card
+2023-07-12,SINV006072,Men Haircut - Regular,1,250,0,0,250,250,250,muhammad muhassin,7025353832,Rizwan,Card
+2023-07-12,SINV006073,Threading - Chin,1,50,0,0,50,50,50,Sheethal,9176360711,Uma,Card
+2023-07-12,SINV006074,Threading - Upperlip,1,40,0,0,40,40,40,Sheethal,9176360711,Uma,Card
+2023-07-12,SINV006075,Threading - Eyebrow,1,50,0,0,50,50,50,Sheethal,9176360711,Uma,Card
+2023-07-12,SINV006076,DE-TAN,1,400,0,0,400,400,400,Sheethal,9176360711,Uma,Card
+2023-07-12,SINV006077,Layercut,1,800,0,0,800,800,800,kayal,7200159023,Sidhant,Card
+2023-07-12,SINV006078,Facial - Golden Glow,1,1700,0,0,1700,1700,1700,kayal,7200159023,Uma,Card
+2023-07-12,SINV006079,DE-TAN,1,400,0,0,400,400,400,kayal,7200159023,Uma,Card
+2023-07-12,SINV006080,V Haircut,1,350,0,0,350,350,350,gowslya,9629774299,Sidhant,Card
+2023-07-12,SINV006081,Threading - Eyebrow,1,50,0,0,50,50,50,gowslya,9629774299,Uma,Card
+2023-07-12,SINV006082,Layercut & Highlights,1,2500,0,0,2500,2500,2500,gowslya,9629774299,Samjana,Card
+2023-07-11,SINV006083,Beard Design,1,150,0,0,150,150,150,gupta,9884550570,Rizwan,Card
+2023-07-11,SINV006084,Men Haircut - Regular,1,400,0,0,400,400,400,naveen,9677432380,Rizwan,Card
+2023-07-11,SINV006085,Men Haircut - Regular,1,150,0,0,150,150,150,samem,9433431823,Rizwan,Card
+2023-07-11,SINV006086,Men Haircut - Regular,1,250,0,0,250,250,250,ali,6381249754,Imran,Cash
+2023-07-11,SINV006087,Men Haircut - Regular,1,400,0,0,400,400,400,ali,6381249754,Rizwan,Cash
+2023-07-11,SINV006088,Threading - Eyebrow,1,50,0,0,50,50,50,ali,6381249754,Reshma,Cash
+2023-07-11,SINV006089,Threading - Eyebrow,1,50,0,0,50,50,50,ali,6381249754,Reshma,Cash
+2023-07-11,SINV006090,Layercut & Highlights,1,1499,0,0,1499,1499,1499,ragi,9840920970,Reshma,Card
+2023-07-11,SINV006091,Keraboost Treatment,1,4500,0,0,4500,4500,4500,gelory,7550126845,Samjana,Cash
+2023-07-11,SINV006092,Kerasmooth Treatment,1,1500,0,0,1500,1500,1500,gelory,7550126845,Reshma,Card
+2023-07-11,SINV006093,Hair Wash,1,300,0,0,300,300,300,vaishnavi,8220546843,Imran,Card
+2023-07-10,SINV006094,Layercut & Highlights,1,2500,0,0,2500,2500,2500,divya,7418926232,Sidhant,Card
+2023-07-10,SINV006095,Threading - Eyebrow,1,50,0,0,50,50,50,keerthama,9600979156,Reshma,Card
+2023-07-10,SINV006096,Hair Wash,1,200,0,0,200,200,200,rizwana,7010396001,Uma,Card
+2023-07-10,SINV006097,Hair Wash,1,100,0,0,100,100,100,rizwana,7010396001,Uma,Cash
+2023-07-10,SINV006098,Threading - Eyebrow,1,50,0,0,50,50,50,Monisha,8807285749,Reshma,Cash
+2023-07-10,SINV006099,Layercut & Highlights,1,2000,0,0,2000,2000,2000,rinku,6381171706,Samjana,Card
+2023-07-10,SINV006100,Men Haircut - Regular,1,400,0,0,400,400,400,sak abdul,8754420398,Rizwan,Card
+2023-07-09,SINV006101,Threading - Eyebrow,1,50,0,0,50,50,50,sarkr,8617798261,Reshma,Cash
+2023-07-09,SINV006102,Smoothening / Straightening - Matrix,1,3600,0,0,3600,3600,3600,vaishnavi,8220546843,Sidhant,Card
+2023-07-09,SINV006103,keratin Treatment,1,2800,0,0,2800,2800,2800,sangeetha,6381000019,Rizwan,Card
+2023-07-09,SINV006104,Hair spa - Loreal / Schwarzkopf - Upto shoulder,1,1000,0,0,1000,1000,1000,sangeetha,6381000019,Uma,Card
+2023-07-09,SINV006105,Layercut & Highlights,1,1499,0,0,1499,1499,1499,jenifer,7200304988,Joy,Cash
+2023-07-09,SINV006106,Hair spa - Loreal / Schwarzkopf - Upto shoulder,1,1300,0,0,1300,1300,1300,jenifer,7200304988,Uma,Card
+2023-07-09,SINV006107,Layercut & Highlights,1,1500,0,0,1500,1500,1500,jenifer,7200304988,Joy,Card
+2023-07-09,SINV006108,Layercut & Highlights,1,1500,0,0,1500,1500,1500,jenifer,7200304988,Joy,Card
+2023-07-09,SINV006109,Men Haircut - Regular,1,300,0,0,300,300,300,pradhati,9040918673,Sidhant,Cash
+2023-07-09,SINV006110,Men Haircut - Regular,1,650,0,0,650,650,650,hema,9094170206,Imran,Card
+2023-07-09,SINV006111,Layercut & Highlights,1,2500,0,0,2500,2500,2500,hema,9094170206,Samjana,Card
+2023-07-09,SINV006112,Layercut,1,800,0,0,800,800,800,sankara,8870820012,Reshma,Cash
+2023-07-09,SINV006113,Smoothening / Straightening - Loreal,1,4500,0,0,4500,4500,4500,firdhous,9894586007,Sidhant,Card
+2023-07-09,SINV006114,EXTENSO SHAMPOO,1,1235,0,0,1235,1235,1235,shakia,9344858042,Rizwan,Card
+2023-07-09,SINV006115,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,shakia,9344858042,Samjana,Card
+2023-07-09,SINV006116,Paraffin Manicure,1,1000,0,0,1000,1000,1000,saviashangari,7449153920,Uma,Card
+2023-07-09,SINV006117,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,saviashangari,7449153920,Joy,Card
+2023-07-09,SINV006118,Facial - De-tan facial,1,2000,0,0,2000,2000,2000,saviashangari,7449153920,Uma,Card
+2023-07-09,SINV006119,Men Combo 1999,1,1000,0,0,1000,1000,1000,ananthi,9841010340,Imran,Card
+2023-07-09,SINV006120,Men Haircut - Regular,1,250,0,0,250,250,250,RICHA,9140395919,Chillbreeze Staff,Card
+2023-07-09,SINV006121,Hair spa - Loreal/Schwarzkopf - Below Shoulder,1,1050,0,0,1050,1050,1050,gloria,8428565960,Samjana,Card
+2023-07-09,SINV006122,Facial - Aroma facial,1,1000,0,0,1000,1000,1000,morris,9493502209,Imran,Cash
+2023-07-09,SINV006123,Beard Design,1,150,0,0,150,150,150,morris,9493502209,Rizwan,Card
+2023-07-09,SINV006124,Men Haircut - Regular,1,400,0,0,400,400,400,piakash,9677156813,Imran,Cash
+2023-07-09,SINV006125,Men Haircut - Regular,1,250,0,0,250,250,250,samar,9790766192,Imran,Card
+2023-07-09,SINV006126,MATRIX SHAMPOO,1,1005,0,0,1005,1005,1005,rashma,9094962473,Rizwan,Card
+2023-07-09,SINV006127,Threading - Eyebrow,1,50,0,0,50,50,50,ramiya,8015123021,Uma,Cash
+2023-07-09,SINV006128,keratin Treatment,1,2800,0,0,2800,2800,2800,uwetha,9940383912,Joy,Card
+2023-07-09,SINV006129,Layercut & Highlights,1,2500,0,0,2500,2500,2500,swetha,8939015567,Samjana,Card
+2023-07-08,SINV006130,keratin Treatment,1,2800,0,0,2800,2800,2800,Briskilla,8489165441,Rizwan,Card
+2023-07-08,SINV006131,keratin Treatment,1,3000,0,0,3000,3000,3000,gupta,9884550570,Sidhant,Card
+2023-07-08,SINV006132,Layercut & Highlights,1,2500,0,0,2500,2500,2500,gupta,9884550570,Joy,Card
+2023-07-08,SINV006133,Layercut & Highlights,1,2500,0,0,2500,2500,2500,trishsa,9940497572,Sidhant,Card
+2023-07-08,SINV006134,Layercut,1,1050,0,0,1050,1050,1050,sunil,8988148483,Sidhant,Card
+2023-07-08,SINV006135,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,nilufa,8402046149,Rizwan,Card
+2023-07-08,SINV006136,Hair spa - Loreal / Schwarzkopf - Below Waist,1,1500,0,0,1500,1500,1500,kaviya,8015037950,Reshma,Card
+2023-07-08,SINV006137,Facial - De-tan facial,1,1200,0,0,1200,1200,1200,vedha,9642918451,Samjana,Card
+2023-07-08,SINV006138,Waxing - Full Body (Without BIKINI),1,1750,0,0,1750,1750,1750,inda priya,7200165592,Reshma,Card
+2023-07-08,SINV006139,Smoothening / Straightening - Matrix,1,3500,0,0,3500,3500,3500,mythili,9940592430,Reshma,Card
+2023-07-08,SINV006140,Men Haircut - Regular,1,250,0,0,250,250,250,aaksh,7845737796,Imran,Card
+2023-07-08,SINV006141,Layercut,1,800,0,0,800,800,800,kaaviya,8526095517,Joy,Card
+2023-07-08,SINV006142,Men Haircut - Regular,1,250,0,0,250,250,250,ali,6381249754,Imran,Card
+2023-07-08,SINV006143,Men Haircut - Regular,1,250,0,0,250,250,250,vineeth,9207926321,Rizwan,Card
+2023-07-08,SINV006144,Layercut,1,1000,0,0,1000,1000,1000,dhanalashmi,9941182714,Imran,Card
+2023-07-08,SINV006145,Men Haircut - Regular,1,220,0,0,220,220,220,vyshakh,9444054370,Sidhant,Cash
+2023-07-08,SINV006146,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,berjeez,9150259448,Rizwan,Cash
+2023-07-08,SINV006147,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,monica jayaraama,9940126828,Samjana,Card
+2023-07-08,SINV006148,Layercut,1,800,0,0,800,800,800,krithika,7397419484,Sidhant,Card
+2023-07-08,SINV006149,Layercut & Highlights,1,2500,0,0,2500,2500,2500,tintu,8921804013,Joy,Card
+2023-07-08,SINV006150,Global Colour - Women - IGORA ROYAL,1,2000,0,0,2000,2000,2000,shelley,6290745844,Rizwan,Card
+2023-07-08,SINV006151,Facial - Skin Lightening,1,2100,0,0,2100,2100,2100,raj kumar,9042582390,Imran,Card
+2023-07-07,SINV006152,Layercut & Highlights,1,2500,0,0,2500,2500,2500,Haristha,9789110030,Sidhant,Card
+2023-07-07,SINV006153,Smoothening / Straightening - Matrix,1,150,0,0,150,150,150,priykay,9080940851,Rizwan,Card
+2023-07-07,SINV006154,Smoothening / Straightening - Matrix,1,2700,0,0,2700,2700,2700,priykay,9080940851,Rizwan,Cash
+2023-07-07,SINV006155,Layercut,1,800,0,0,800,800,800,pandeeshani,8668126371,Joy,Card
+2023-07-07,SINV006156,Facial - Skin Lightening,1,4050,0,0,4050,4050,4050,premi,9629896589,Uma,Card
+2023-07-07,SINV006157,keratin Treatment,1,1400,0,0,1400,1400,1400,sandhiya,8778048443,Samjana,Card
+2023-07-07,SINV006158,keratin Treatment,1,2600,0,0,2600,2600,2600,sandhiya,8778048443,Samjana,Cash
+2023-07-07,SINV006159,keratin Treatment,1,2800,0,0,2800,2800,2800,rizwana,7010396001,Reshma,Cash
+2023-07-07,SINV006160,Threading - Eyebrow,1,50,0,0,50,50,50,devi,9344389137,Uma,Cash
+2023-07-07,SINV006161,Smoothening / Straightening - Matrix,1,4000,0,0,4000,4000,4000,nivetha,9600093531,Joy,Cash
+2023-07-07,SINV006162,MATRIX SHAMPOO,1,1235,0,0,1235,1235,1235,mejali,8056114909,Rizwan,Card
+2023-07-07,SINV006163,Hair Wash,1,300,0,0,300,300,300,mejali,8056114909,Uma,Card
+2023-07-06,SINV006164,Hair spa - Loreal / Schwarzkopf - Upto shoulder,1,1000,0,0,1000,1000,1000,soumiya,8681037933,Uma,Card
+2023-07-06,SINV006165,Layercut & Highlights,1,1500,0,0,1500,1500,1500,soumiya,8681037933,Joy,Card
+2023-07-06,SINV006166,Threading - Eyebrow,1,140,0,0,140,140,140,angel,9786488445,Uma,Card
+2023-07-06,SINV006167,Men Haircut - Regular,1,250,0,0,250,250,250,thymas,8056911701,Rizwan,Card
+2023-07-06,SINV006168,Threading - Eyebrow,1,100,0,0,100,100,100,staffi,9176521245,Uma,Card
+2023-07-06,SINV006169,Hair Wash,1,300,0,0,300,300,300,shalini,9962767244,Imran,Cash
+2023-07-06,SINV006170,Layercut,1,800,0,0,800,800,800,shalini,9962767244,Sidhant,Cash
+2023-07-06,SINV006171,Layercut & Highlights,1,1500,0,0,1500,1500,1500,deepa,8939292617,Sidhant,Cash
+2023-07-06,SINV006172,Hair Wash,1,500,0,0,500,500,500,priyadrashni,9566250540,Sidhant,Card
+2023-07-06,SINV006173,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,rashma,9094962473,Sidhant,Card
+2023-07-06,SINV006174,Layercut,1,1000,0,0,1000,1000,1000,kalpana,8148753759,Joy,Card
+2023-07-06,SINV006175,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,kalpana,8148753759,Joy,Card
+2023-07-06,SINV006176,Beard Design,1,150,0,0,150,150,150,surya,8870800877,Imran,Card
+2023-07-06,SINV006177,Threading - Eyebrow,1,50,0,0,50,50,50,megha,8072710823,Uma,Card
+2023-07-05,SINV006178,Shave / Trimming,1,200,0,0,200,200,200,thanasekar,9487357245,Rizwan,Card
+2023-07-05,SINV006179,Men Haircut - Regular,1,200,0,0,200,200,200,thanasekar,9487357245,Sidhant,Card
+2023-07-05,SINV006180,keratin Treatment,1,4000,0,0,4000,4000,4000,Shalani,9962764990,Sidhant,Card
+2023-07-05,SINV006181,Layercut & Highlights,1,2000,0,0,2000,2000,2000,suyam jothi,7010483322,Joy,Card
+2023-07-05,SINV006182,Threading - Eyebrow,1,50,0,0,50,50,50,Aarthi,9884048590,Reshma,Card
+2023-07-05,SINV006183,Threading - Eyebrow,1,50,0,0,50,50,50,jaisha,7598907977,Uma,Cash
+2023-07-05,SINV006184,Hair spa - Loreal / Schwarzkopf - Mid waist,1,1400,0,0,1400,1400,1400,abrahia,9544875605,Imran,Card
+2023-07-05,SINV006185,Facial - Aroma facial,1,800,0,0,800,800,800,monisha,8072572434,Uma,Card
+2023-07-05,SINV006186,Layercut & Highlights,1,1000,0,0,1000,1000,1000,harini,9884265886,Joy,Card
+2023-07-05,SINV006187,V Haircut,1,450,0,0,450,450,450,amudha,8778388186,Uma,Cash
+2023-07-05,SINV006188,Men Haircut - Regular,1,400,0,0,400,400,400,SAKTHI,9962112315,Joy,Cash
+2023-07-05,SINV006189,Men Haircut - Regular,1,250,0,0,250,250,250,senthil,9600038834,Imran,Card
+2023-07-04,SINV006190,Layercut & Highlights,1,1000,0,0,1000,1000,1000,sindhu,6374484739,Reshma,Cash
+2023-07-04,SINV006191,Layercut,1,500,0,0,500,500,500,sindhu,6374484739,Reshma,Card
+2023-07-04,SINV006192,Layercut,1,1500,0,0,1500,1500,1500,sindhu,6374484739,Rizwan,Card
+2023-07-04,SINV006193,Layercut,1,700,0,0,700,700,700,kiruthik,7358548243,Rizwan,Card
+2023-07-04,SINV006194,Hair Wash,1,300,0,0,300,300,300,yashika,7305444047,Reshma,Cash
+2023-07-04,SINV006195,keratin Treatment,1,4000,0,0,4000,4000,4000,susanna,7550152527,Joy,Card
+2023-07-04,SINV006196,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,deepika,7094625593,Samjana,Cash
+2023-07-04,SINV006197,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,mejali,8056114909,Rizwan,Card
+2023-07-04,SINV006198,Men Haircut - Regular,1,400,0,0,400,400,400,vignesh,9344380096,Rizwan,Card
+2023-07-04,SINV006199,Threading - Eyebrow,1,150,0,0,150,150,150,archna,9701840780,Reshma,Card
+2023-07-04,SINV006200,Layercut & Highlights,1,1500,0,0,1500,1500,1500,archna,9701840780,Reshma,Card
+2023-07-04,SINV006201,Layercut & Highlights,1,3000,0,0,3000,3000,3000,priya,9840030088,Joy,Card
+2023-07-04,SINV006202,Men Haircut - Regular,1,250,0,0,250,250,250,priya,9790212272,Imran,Cash
+2023-07-04,SINV006203,V Haircut,1,300,0,0,300,300,300,priya,9790212272,Joy,Cash
+2023-07-04,SINV006204,Threading - Eyebrow,1,100,0,0,100,100,100,priya,9790212272,Reshma,Cash
+2023-07-04,SINV006205,V Haircut,1,500,0,0,500,500,500,priya,9790212272,Joy,Cash
+2023-07-03,SINV006206,Smoothening / Straightening - Matrix,1,500,0,0,500,500,500,sunill,9710305066,Uma,Card
+2023-07-03,SINV006207,Smoothening / Straightening - Matrix,1,600,0,0,600,600,600,sunill,9710305066,Uma,Card
+2023-07-03,SINV006208,Smoothening / Straightening - Matrix,1,2500,0,0,2500,2500,2500,sunill,9710305066,Reshma,Cash
+2023-07-03,SINV006209,Threading - Eyebrow,1,50,0,0,50,50,50,ali,6381249754,Uma,Card
+2023-07-03,SINV006210,Men COMBO - 499,1,499,0,0,499,499,499,joker,97913338898,Sidhant,Card
+2023-07-03,SINV006211,Hair Wash,1,300,0,0,300,300,300,vijay lakshmi,7094757174,Rizwan,Cash
+2023-07-03,SINV006212,keratin Treatment,1,3499,0,0,3499,3499,3499,saranya,9042589503,Samjana,Card
+2023-07-03,SINV006213,Facial - Fruit facial,1,1500,0,0,1500,1500,1500,priya,9500014589,Uma,Cash
+2023-07-03,SINV006214,keratin Treatment,1,5000,0,0,5000,5000,5000,priya,9500014589,Rizwan,Card
+2023-07-02,SINV006215,Smoothening / Straightening - Matrix,1,3500,0,0,3500,3500,3500,shalini,9962767244,Sidhant,Card
+2023-07-02,SINV006216,Smoothening / Straightening - Matrix,1,3500,0,0,3500,3500,3500,shalini,9962767244,Rizwan,Cash
+2023-07-02,SINV006217,Layercut,1,800,0,0,800,800,800,uajathohi,9600699255,Sidhant,Cash
+2023-07-02,SINV006218,Smoothening / Straightening - Loreal,1,1200,0,0,1200,1200,1200,uajathohi,9600699255,Rizwan,Cash
+2023-07-02,SINV006219,Smoothening / Straightening - Loreal,1,2800,0,0,2800,2800,2800,uajathohi,9600699255,Rizwan,Card
+2023-07-02,SINV006220,Men Haircut - Regular,1,400,0,0,400,400,400,nithya,7094006857,Joy,Card
+2023-07-02,SINV006221,Massage - Hand,1,550,0,0,550,550,550,nithya,7094006857,Uma,Card
+2023-07-02,SINV006222,Men Haircut - Regular,1,250,0,0,250,250,250,vijay,9566179861,Imran,Cash
+2023-07-02,SINV006223,Men Haircut - Regular,1,400,0,0,400,400,400,vijay,9566179861,Rizwan,Cash
+2023-07-02,SINV006224,Men Haircut - Regular,1,500,0,0,500,500,500,man,6383929191,Imran,Card
+2023-07-02,SINV006225,Men Haircut - Regular,1,250,0,0,250,250,250,sae vanam,9597675679,Imran,Cash
+2023-07-02,SINV006226,Men Haircut - Regular,1,250,0,0,250,250,250,sae vanam,9597675679,Rizwan,Cash
+2023-07-02,SINV006227,Beard Design,1,150,0,0,150,150,150,morris,9493502209,Imran,Card
+2023-07-02,SINV006228,Men Haircut - Regular,1,250,0,0,250,250,250,archna,9701840780,Rizwan,Card
+2023-07-02,SINV006229,Layercut,1,800,0,0,800,800,800,manikandan,7305179169,Reshma,Cash
+2023-07-02,SINV006230,Facial - Golden Glow,1,2700,0,0,2700,2700,2700,Lakshmi priya,9496379812,Uma,Card
+2023-07-02,SINV006231,Smoothening / Straightening - Schwarzkopf,1,5000,0,0,5000,5000,5000,priya,6383094091,Joy,Card
+2023-07-02,SINV006232,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,prethipa,6374104879,Reshma,Card
+2023-07-02,SINV006233,Layercut & Highlights,1,2500,0,0,2500,2500,2500,geeta,9500136017,Samjana,Card
+2023-07-02,SINV006234,Men Haircut - Regular,1,400,0,0,400,400,400,amish,8940654118,Rizwan,Card
+2023-07-02,SINV006235,Shave / Trimming,1,150,0,0,150,150,150,ellongo,9739992637,Imran,Cash
+2023-07-02,SINV006236,Smoothening / Straightening - Matrix,1,850,0,0,850,850,850,suuetha,9962209146,Reshma,Card
+2023-07-02,SINV006237,Layercut & Highlights,1,2500,0,0,2500,2500,2500,vrsha,7358499477,Joy,Card
+2023-07-02,SINV006238,Layercut,1,800,0,0,800,800,800,vazshini,7305608443,Sidhant,Cash
+2023-07-02,SINV006239,Layercut & Highlights,1,2500,0,0,2500,2500,2500,sherin,9150920968,Samjana,Cash
+2023-07-02,SINV006240,Men Haircut - Regular,1,250,0,0,250,250,250,s abimang,9514150426,Imran,Card
+2023-07-02,SINV006241,Men Haircut - Regular,1,250,0,0,250,250,250,Sanjiv,9791279771,Joy,Card
+2023-07-02,SINV006242,Men Haircut - Regular,1,250,0,0,250,250,250,Sanjiv,9791279771,Imran,Card
+2023-07-02,SINV006243,Layercut,1,850,0,0,850,850,850,razika,8525875300,Sidhant,Card
+2023-07-02,SINV006244,Layercut & Highlights,1,2600,0,0,2600,2600,2600,smeesha,9072202554,Samjana,Card
+2023-07-02,SINV006245,Hair Wash,1,500,0,0,500,500,500,abipami,9176095562,Imran,Card
+2023-07-02,SINV006246,Paraffin Pedicure,1,500,0,0,500,500,500,maha,8220361045,Uma,Card
+2023-07-01,SINV006247,Threading - Eyebrow,1,120,0,0,120,120,120,sherisha,9701827252,Vaishali,Card
+2023-07-01,SINV006248,Threading - Eyebrow,1,50,0,0,50,50,50,kar thikaa k,6379256681,Reshma,Card
+2023-07-01,SINV006249,Layercut,1,800,0,0,800,800,800,revathy,9345899938,Sidhant,Cash
+2023-07-01,SINV006250,keratin Treatment,1,2800,0,0,2800,2800,2800,revathy,9345899938,Imran,Cash
+2023-07-01,SINV006251,keratin Treatment,1,6000,0,0,6000,6000,6000,laitha,9789810200,Joy,Card
+2023-07-01,SINV006252,keratin Treatment,1,4000,0,0,4000,4000,4000,abinaya,8148173182,Rizwan,Card
+2023-07-01,SINV006253,Smoothening / Straightening - Loreal,1,3999,0,0,3999,3999,3999,usha,9384914754,Samjana,Card
+2023-07-01,SINV006254,Threading - Eyebrow,1,50,0,0,50,50,50,udhaya,7904974491,Uma,Card
+2023-07-01,SINV006255,Beard Design,1,150,0,0,150,150,150,mod safeeullh,9840579510,Rizwan,Cash
+2023-07-01,SINV006256,Men Haircut - Regular,1,150,0,0,150,150,150,shiny,8919721357,Imran,Card
+2023-07-01,SINV006257,Layercut & Highlights,1,2500,0,0,2500,2500,2500,shiny,8919721357,Sidhant,Card
+2023-07-01,SINV006258,Men Haircut - Regular,1,300,0,0,300,300,300,KAVITHA,9962290581,Rizwan,Card
+2023-07-01,SINV006259,Threading - Eyebrow,1,50,0,0,50,50,50,durga,9345519735,Vaishali,Card
+2023-07-01,SINV006260,Layercut,1,800,0,0,800,800,800,durga,9345519735,Joy,Card
+2023-07-01,SINV006261,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,pooja,9361266490,Reshma,Card
+2023-07-01,SINV006262,Layercut & Highlights,1,1500,0,0,1500,1500,1500,pooja,9361266490,Reshma,Card
+2023-07-01,SINV006263,Layercut & Highlights,1,1500,0,0,1500,1500,1500,dida,824884745,Joy,Card
+2023-07-01,SINV006264,Hair Wash,1,300,0,0,300,300,300,nila,8925035209,Vaishali,Card
+2023-07-01,SINV006265,Hair Wash,1,300,0,0,300,300,300,nila,8925035209,Rizwan,Card
+2023-07-01,SINV006266,Hair Wash,1,300,0,0,300,300,300,theivaa,9345511467,Samjana,Card
+2023-07-01,SINV006267,Layercut,1,800,0,0,800,800,800,pooja gehlot,9399577122,Sidhant,Card
+2023-07-01,SINV006268,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,supriya,7358485955,Sidhant,Card
+2023-07-01,SINV006269,MATRIX SHAMPOO,1,1655,0,0,1655,1655,1655,humaira,7550237434,Imran,Card
+2023-07-01,SINV006270,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,humaira,7550237434,Imran,Card
+2023-07-01,SINV006271,Beard Design,1,150,0,0,150,150,150,pele,8939692957,Imran,Cash
+2023-07-01,SINV006272,keratin Treatment,1,2800,0,0,2800,2800,2800,vijay lakshmi,7094757174,Samjana,Card
+2023-07-01,SINV006273,Layercut,1,800,0,0,800,800,800,bharath,9952551360,Joy,Card
+2023-06-30,SINV006274,Layercut & Highlights,1,2500,0,0,2500,2500,2500,durga,9094403577,Sidhant,Card
+2023-06-30,SINV006275,MATRIX SHAMPOO,1,650,0,0,650,650,650,sowmiya,8608732693,Joy,Card
+2023-06-30,SINV006276,Facial - Golden Glow,1,2000,0,0,2000,2000,2000,sowmiya,8608732693,Uma,Card
+2023-06-30,SINV006277,Smoothening / Straightening - Schwarzkopf,1,4000,0,0,4000,4000,4000,sowmiya,8608732693,Uma,Card
+2023-06-30,SINV006278,Facial - Diamond Advanced,1,700,0,0,700,700,700,abhiroop,7005470048,Imran,Card
+2023-06-30,SINV006279,Hair Wash,1,1500,0,0,1500,1500,1500,ashwarya,7338941521,Uma,Cash
+2023-06-30,SINV006280,keratin Treatment,1,2800,0,0,2800,2800,2800,nila,8925035209,Joy,Card
+2023-06-30,SINV006281,keratin Treatment,1,2800,0,0,2800,2800,2800,nila,8925035209,Samjana,Card
+2023-06-30,SINV006282,Global colour - Women - IGORA ROYAL - Below Should,1,1000,0,0,1000,1000,1000,parsanth,9003154968,Sidhant,Card
+2023-06-30,SINV006283,DE-TAN,1,600,0,0,600,600,600,parsanth,9003154968,Vaishali,Card
+2023-06-30,SINV006284,Facial - Fruit facial,1,600,0,0,600,600,600,parsanth,9003154968,Vaishali,Card
+2023-06-30,SINV006285,Men Haircut - Regular,1,350,0,0,350,350,350,guhan,9944397160,Imran,Card
+2023-06-30,SINV006286,Threading - Eyebrow,1,50,0,0,50,50,50,basha,9787859936,Uma,Cash
+2023-06-29,SINV006287,Smoothening / Straightening - Loreal,1,4500,0,0,4500,4500,4500,udhaya,7904974491,Joy,Cash
+2023-06-29,SINV006288,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,sherin,8122157648,Samjana,Cash
+2023-06-29,SINV006289,Facial - Aroma facial,1,1000,0,0,1000,1000,1000,ali,6381249754,Vaishali,Cash
+2023-06-29,SINV006290,Men Haircut - Regular,1,400,0,0,400,400,400,ali,6381249754,Rizwan,Cash
+2023-06-29,SINV006291,Hair Wash,1,100,0,0,100,100,100,suhana,9062184536,Vaishali,Card
+2023-06-29,SINV006292,Hair Wash,1,500,0,0,500,500,500,shahanel,9062184336,Vaishali,Cash
+2023-06-29,SINV006293,Threading - Eyebrow,1,50,0,0,50,50,50,vindhine,9962772926,Vaishali,Card
+2023-06-29,SINV006294,Threading - Eyebrow,1,50,0,0,50,50,50,dheivaa,8807830903,Vaishali,Card
+2023-06-29,SINV006295,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,dheivaa,8807830903,Joy,Card
+2023-06-29,SINV006296,Threading - Chin,1,50,0,0,50,50,50,sivsh,9597424713,Vaishali,Card
+2023-06-29,SINV006297,Threading - Eyebrow,1,50,0,0,50,50,50,sivsh,9597424713,Vaishali,Card
+2023-06-29,SINV006298,Beard Design,1,150,0,0,150,150,150,sivsh,9597424713,Rizwan,Card
+2023-06-29,SINV006299,Threading - Eyebrow,1,40,0,0,40,40,40,nancy,9381022415,Vaishali,Card
+2023-06-29,SINV006300,Men Haircut - Regular,1,250,0,0,250,250,250,naveen kumar,7708065690,Sidhant,Card
+2023-06-29,SINV006301,Men Haircut - Regular,1,250,0,0,250,250,250,vinoth,8526727724,Sidhant,Card
+2023-06-28,SINV006302,DE-TAN,1,600,0,0,600,600,600,moalaith,9524223416,Vaishali,Card
+2023-06-28,SINV006303,Facial - Skin Lightening,1,3000,0,0,3000,3000,3000,moalaith,9524223416,Vaishali,Card
+2023-06-28,SINV006304,Threading - Forehead,1,50,0,0,50,50,50,payal,7824042794,Vaishali,Cash
+2023-06-28,SINV006305,Threading - Eyebrow,1,50,0,0,50,50,50,LEELA,7639502076,Uma,Cash
+2023-06-28,SINV006306,Men Haircut - Regular,1,250,0,0,250,250,250,abhishek,6282356685,Imran,Cash
+2023-06-28,SINV006307,Threading - Eyebrow,1,150,0,0,150,150,150,roshane,9556667222,Reshma,Card
+2023-06-28,SINV006308,Layercut,1,800,0,0,800,800,800,roshane,9556667222,Reshma,Card
+2023-06-28,SINV006309,Paraffin Pedicure,1,500,0,0,500,500,500,saiprya,9500999144,Uma,Card
+2023-06-28,SINV006310,Layercut & Highlights,1,2500,0,0,2500,2500,2500,saiprya,9500999144,Sidhant,Card
+2023-06-28,SINV006311,Hair Wash,1,450,0,0,450,450,450,deepka,8825538968,Uma,Card
+2023-06-28,SINV006312,Men Haircut - Regular,1,400,0,0,400,400,400,deshna,9176993099,Imran,Card
+2023-06-28,SINV006313,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,deshna,9176993099,Uma,Card
+2023-06-28,SINV006314,Threading - Eyebrow,1,50,0,0,50,50,50,anusree s,9965845220,Vaishali,Card
+2023-06-28,SINV006315,Threading - Eyebrow,1,50,0,0,50,50,50,payal,782442794,Vaishali,Cash
+2023-06-28,SINV006316,Men Haircut - Regular,1,400,0,0,400,400,400,parsanth,9003154968,Imran,Card
+2023-06-28,SINV006317,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,HARINI,9840742021,Reshma,Cash
+2023-06-28,SINV006318,Layercut & Highlights,1,2500,0,0,2500,2500,2500,parsanth,9003154968,Sidhant,Card
+2023-06-28,SINV006319,Men Haircut - Regular,1,400,0,0,400,400,400,bobby,8839696144,Rizwan,Card
+2023-06-28,SINV006320,Threading - Eyebrow,1,50,0,0,50,50,50,meghasharma,8859075234,Joy,Card
+2023-06-28,SINV006321,Layercut,1,800,0,0,800,800,800,meghasharma,8859075234,Samjana,Card
+2023-06-28,SINV006322,Threading - Eyebrow,1,50,0,0,50,50,50,salve,9176415533,Vaishali,Card
+2023-06-27,SINV006323,Men Haircut - Regular,1,250,0,0,250,250,250,logesh,9629156568,Rizwan,Card
+2023-06-27,SINV006324,Smoothening / Straightening - Loreal,1,1900,0,0,1900,1900,1900,basha,9787859936,Uma,Card
+2023-06-27,SINV006325,Smoothening / Straightening - Loreal,1,3000,0,0,3000,3000,3000,basha,9787859936,Uma,Cash
+2023-06-27,SINV006326,MATRIX SHAMPOO,1,1655,0,0,1655,1655,1655,anitha,7305157971,Rizwan,Card
+2023-06-27,SINV006327,Hair Wash,1,300,0,0,300,300,300,aastha,7695058823,Vaishali,Card
+2023-06-27,SINV006328,Hair Wash,1,300,0,0,300,300,300,aastha,7695058823,Rizwan,Card
+2023-06-27,SINV006329,Smoothening / Straightening - Loreal,1,3999,0,0,3999,3999,3999,kaniha,8122855079,Rizwan,Card
+2023-06-27,SINV006330,Threading - Eyebrow,1,50,0,0,50,50,50,sangtha,9597010800,Vaishali,Cash
+2023-06-27,SINV006331,Beard Design,1,150,0,0,150,150,150,baja,9952429472,Imran,Card
+2023-06-27,SINV006332,Men Haircut - Regular,1,300,0,0,300,300,300,sarmila,944524275,Rizwan,Card
+2023-06-27,SINV006333,Layercut & Highlights,1,1499,0,0,1499,1499,1499,shaguftha,6383459236,Rizwan,Card
+2023-06-27,SINV006334,keratin Treatment,1,4000,0,0,4000,4000,4000,indu,9677031508,Reshma,Cash
+2023-06-27,SINV006335,Kerasmooth Treatment,1,3499,0,0,3499,3499,3499,nancy,9381022415,Rizwan,Cash
+2023-06-27,SINV006336,Layercut,1,550,0,0,550,550,550,mamta,9791481682,Reshma,Card
+2023-06-27,SINV006337,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,chandini,9677682631,Rizwan,Card
+2023-06-27,SINV006338,Hair spa - Loreal / Schwarzkopf - Upto shoulder,1,1000,0,0,1000,1000,1000,yavashi,7305339869,Vaishali,Cash
+2023-06-26,SINV006339,Threading - Eyebrow,1,50,0,0,50,50,50,vedha,9894777394,Uma,Cash
+2023-06-26,SINV006340,Threading - Eyebrow,1,50,0,0,50,50,50,kanimozhi,9344391484,Uma,Card
+2023-06-26,SINV006341,Smoothening / Straightening - Matrix,1,800,0,0,800,800,800,kanimozhi,9344391484,Reshma,Card
+2023-06-26,SINV006342,Smoothening / Straightening - Matrix,1,2000,0,0,2000,2000,2000,kanimozhi,9344391484,Reshma,Cash
+2023-06-26,SINV006343,Men Haircut - Regular,1,250,0,0,250,250,250,rohan,6379422098,Rizwan,Card
+2023-06-26,SINV006344,Men COMBO - 499,1,499,0,0,499,499,499,dharani,9976307832,Imran,Card
+2023-06-26,SINV006345,Threading - Eyebrow,1,50,0,0,50,50,50,jayante,9080861072,Uma,Card
+2023-06-26,SINV006346,keratin Treatment,1,3499,0,0,3499,3499,3499,pavithra,9043256601,Samjana,Card
+2023-06-26,SINV006347,keratin Treatment,1,3499,0,0,3499,3499,3499,helen jency,7200545583,Sidhant,Card
+2023-06-26,SINV006348,Hair Wash,1,300,0,0,300,300,300,kavisha,9789985530,Samjana,Cash
+2023-06-26,SINV006349,Waxing - Full Body (Without BIKINI),1,1150,0,0,1150,1150,1150,priya,8884122112,Uma,Cash
+2023-06-26,SINV006350,Facial - Fruit facial,1,1500,0,0,1500,1500,1500,sathis,9940441545,Imran,Card
+2023-06-26,SINV006351,Threading - Eyebrow,1,50,0,0,50,50,50,v pantih,8610147006,Reshma,Cash
+2023-06-26,SINV006352,Threading - Eyebrow,1,50,0,0,50,50,50,priya,7695843178,Uma,Card
+2023-06-25,SINV006353,Layercut,1,1550,0,0,1550,1550,1550,monishe,8939549947,Sidhant,Cash
+2023-06-25,SINV006354,Threading - Eyebrow,1,50,0,0,50,50,50,jeenu,8903746395,Reshma,Card
+2023-06-25,SINV006355,DE-TAN,1,550,0,0,550,550,550,priya,9790212272,Uma,Card
+2023-06-25,SINV006356,Hair spa - Loreal/Schwarzkopf - Below Shoulder,1,1000,0,0,1000,1000,1000,anusha,6383627765,Uma,Cash
+2023-06-25,SINV006357,Layercut,1,800,0,0,800,800,800,anusha,6383627765,Samjana,Cash
+2023-06-25,SINV006358,Smoothening / Straightening - Loreal,1,3000,0,0,3000,3000,3000,manisha,8807270061,Rizwan,Cash
+2023-06-25,SINV006359,Smoothening / Straightening - Loreal,1,1000,0,0,1000,1000,1000,manisha,8807270061,Rizwan,Card
+2023-06-25,SINV006360,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,manisha,8807270061,Joy,Card
+2023-06-25,SINV006361,keratin Treatment,1,3000,0,0,3000,3000,3000,divya kumar,9600167727,Reshma,Cash
+2023-06-25,SINV006362,keratin Treatment,1,150,0,0,150,150,150,divya kumar,9600167727,Reshma,Card
+2023-06-25,SINV006363,Threading - Eyebrow,1,150,0,0,150,150,150,vidya,9003389775,Reshma,Card
+2023-06-25,SINV006364,Layercut,1,800,0,0,800,800,800,vidya,9003389775,Reshma,Card
+2023-06-25,SINV006365,Smoothening / Straightening - Matrix,1,800,0,0,800,800,800,aastha,7695058823,Samjana,Card
+2023-06-25,SINV006366,Smoothening / Straightening - Matrix,1,2000,0,0,2000,2000,2000,aastha,7695058823,Samjana,Cash
+2023-06-25,SINV006367,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,aastha,7695058823,Sidhant,Card
+2023-06-25,SINV006368,Men Haircut - Regular,1,400,0,0,400,400,400,mahes,9890557708,Imran,Cash
+2023-06-25,SINV006369,Layercut,1,800,0,0,800,800,800,rathisha,6380741184,Reshma,Card
+2023-06-25,SINV006370,Waxing - Full Body (Without BIKINI),1,1500,0,0,1500,1500,1500,monika,7447090660,Uma,Card
+2023-06-25,SINV006371,Smoothening / Straightening - Loreal,1,3500,0,0,3500,3500,3500,keerthi,7358714151,Samjana,Cash
+2023-06-25,SINV006372,V Haircut,1,500,0,0,500,500,500,meera,7356463631,Reshma,Card
+2023-06-25,SINV006373,Hair spa - Loreal / Schwarzkopf - Upto shoulder,1,700,0,0,700,700,700,ali,6381249754,Rizwan,Cash
+2023-06-25,SINV006374,Haircut - (U / V / Trim),1,300,0,0,300,300,300,sabita,7550209295,Joy,Cash
+2023-06-25,SINV006375,Hair Wash,1,300,0,0,300,300,300,roshni,7397454421,Imran,Cash
+2023-06-25,SINV006376,Men Haircut - Regular,1,400,0,0,400,400,400,shiva guru,7010743527,Imran,Card
+2023-06-25,SINV006377,Men Haircut - Regular,1,220,0,0,220,220,220,mithra,8122747384,Joy,Cash
+2023-06-24,SINV006378,Threading - Eyebrow,2,50,0,0,100,100,100,meena,9524207745,Vaishali,Card
+2023-06-24,SINV006379,Layercut & Highlights,1,2500,0,0,2500,2500,2500,meena,9524207745,Sidhant,Card
+2023-06-24,SINV006380,Waxing - Full Legs,1,1000,0,0,1000,1000,1000,saneema,7708229764,Uma,Card
+2023-06-24,SINV006381,Hair spa - Loreal/Schwarzkopf - Below Shoulder,1,1000,0,0,1000,1000,1000,saneema,7708229764,Uma,Card
+2023-06-24,SINV006382,Threading - Eyebrow,1,150,0,0,150,150,150,monika,8580667188,Uma,Card
+2023-06-24,SINV006383,Threading - Eyebrow,1,50,0,0,50,50,50,haritha,8072252523,Reshma,Cash
+2023-06-24,SINV006384,Layercut & Highlights,1,2500,0,0,2500,2500,2500,haritha,8072252523,Sidhant,Cash
+2023-06-24,SINV006385,Men Haircut - Regular,1,400,0,0,400,400,400,keerthika,7200719485,Imran,Card
+2023-06-24,SINV006386,Threading - Eyebrow,1,50,0,0,50,50,50,keerthika,7200719485,Reshma,Card
+2023-06-24,SINV006387,Layercut & Highlights,1,2500,0,0,2500,2500,2500,keerthika,7200719485,Joy,Card
+2023-06-24,SINV006388,Men Haircut - Regular,1,400,0,0,400,400,400,praveen kumar,9486733205,Rizwan,Card
+2023-06-24,SINV006389,Haircut - (U / V / Trim),1,500,0,0,500,500,500,annette,7397471886,Sidhant,Card
+2023-06-24,SINV006390,Waxing - Bikini Line,1,400,0,0,400,400,400,Jothi,9597157741,Reshma,Card
+2023-06-24,SINV006391,Threading - Eyebrow,1,50,0,0,50,50,50,sruthu,9514826731,Vaishali,Card
+2023-06-24,SINV006392,Layercut,1,800,0,0,800,800,800,priyanka,9788352801,Reshma,Card
+2023-06-24,SINV006393,Layercut,1,800,0,0,800,800,800,baby,6383810628,Sidhant,Card
+2023-06-24,SINV006394,Beard Design,1,150,0,0,150,150,150,hanhie,9500795447,Imran,Card
+2023-06-24,SINV006395,Men Haircut - Regular,1,500,0,0,500,500,500,anupama,9790823451,Imran,Cash
+2023-06-24,SINV006396,Threading - Eyebrow,1,140,0,0,140,140,140,anupama,9790823451,Uma,Cash
+2023-06-24,SINV006397,Hair Wash,1,300,0,0,300,300,300,aishwarya,9994768376,Reshma,Card
+2023-06-24,SINV006398,Hair Wash,1,300,0,0,300,300,300,gayathri k,9940292556,Vaishali,Card
+2023-06-24,SINV006399,Layercut,1,800,0,0,800,800,800,Reshma,9566207072,Joy,Card
+2023-06-24,SINV006400,DE-TAN,1,600,0,0,600,600,600,abinash,9176270976,Vaishali,Card
+2023-06-24,SINV006401,keratin Treatment,1,3600,0,0,3600,3600,3600,abinash,9176270976,Sidhant,Card
+2023-06-24,SINV006402,Threading - Chin,1,40,0,0,40,40,40,ramya,7401262663,Uma,Card
+2023-06-24,SINV006403,Layercut,1,800,0,0,800,800,800,ramya,7401262663,Samjana,Card
+2023-06-24,SINV006404,Threading - Chin,1,40,0,0,40,40,40,ramya,7401262663,Uma,Card
+2023-06-24,SINV006405,Threading - Eyebrow,1,50,0,0,50,50,50,ramya,7401262663,Vaishali,Card
+2023-06-24,SINV006406,Waxing - Full Front / Back,1,400,0,0,400,400,400,ramya,7401262663,Uma,Card
+2023-06-24,SINV006407,Facial - Fruit facial,1,600,0,0,600,600,600,ramya,7401262663,Uma,Card
+2023-06-24,SINV006408,Threading - Eyebrow,1,50,0,0,50,50,50,ramya,7401262663,Uma,Card
+2023-06-24,SINV006409,keratin Treatment,1,3300,0,0,3300,3300,3300,durga,9344719476,Reshma,Cash
+2023-06-24,SINV006410,Men Haircut - Regular,1,400,0,0,400,400,400,arun,6385044055,Imran,Card
+2023-06-24,SINV006411,Men Haircut - Regular,1,250,0,0,250,250,250,nisar,9790550259,Imran,Card
+2023-06-24,SINV006412,Threading - Eyebrow,1,50,0,0,50,50,50,akku,9840493979,Uma,Card
+2023-06-24,SINV006413,Layercut,1,800,0,0,800,800,800,akku,9840493979,Joy,Card
+2023-06-24,SINV006414,Threading - Eyebrow,1,100,0,0,100,100,100,kaavya,9043593542,Uma,Card
+2023-06-24,SINV006415,Layercut,1,800,0,0,800,800,800,kaavya,9043593542,Joy,Card
+2023-06-24,SINV006416,Men Haircut - Regular,1,250,0,0,250,250,250,prabu,8754422133,Sidhant,Cash
+2023-06-23,SINV006417,keratin Treatment,1,3600,0,0,3600,3600,3600,maheshwari,8189972241,Rizwan,Cash
+2023-06-23,SINV006418,Men COMBO - 499,1,500,0,0,500,500,500,ali,6381249754,Rizwan,Card
+2023-06-23,SINV006419,Threading - Eyebrow,1,50,0,0,50,50,50,sandhya,9884551426,Uma,Card
+2023-06-23,SINV006420,Layercut,1,800,0,0,800,800,800,sandhya,9884551426,Joy,Card
+2023-06-23,SINV006421,Men Haircut - Regular,1,250,0,0,250,250,250,venganda,9840761289,Rizwan,Cash
+2023-06-23,SINV006422,Layercut,1,800,0,0,800,800,800,aswalhw,6282482278,Sidhant,Card
+2023-06-23,SINV006423,Men Combo - 699,1,700,0,0,700,700,700,ajith,99412892258,Imran,Card
+2023-06-23,SINV006424,DE-TAN,1,500,0,0,500,500,500,manisha,8778543140,Uma,Card
+2023-06-23,SINV006425,Facial - Fruit facial,1,600,0,0,600,600,600,manisha,8778543140,Uma,Card
+2023-06-23,SINV006426,keratin Treatment,1,1200,0,0,1200,1200,1200,roshini,9884760792,Reshma,Card
+2023-06-23,SINV006427,keratin Treatment,1,1600,0,0,1600,1600,1600,roshini,9884760792,Reshma,Cash
+2023-06-23,SINV006428,keratin Treatment,1,2800,0,0,2800,2800,2800,kavisha,9840042557,Rizwan,Cash
+2023-06-23,SINV006429,Layercut & Highlights,1,1500,0,0,1500,1500,1500,divya,7418522232,Sidhant,Card
+2023-06-23,SINV006430,HAIR WAX,1,150,0,0,150,150,150,nandhimi,7540055970,Rizwan,Card
+2023-06-23,SINV006431,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,swathi,9962457799,Samjana,Cash
+2023-06-23,SINV006432,Smoothening / Straightening - Loreal,1,3999,0,0,3999,3999,3999,divya,9790998167,Joy,Card
+2023-06-22,SINV006433,Threading - Upperlip,1,40,0,0,40,40,40,abe,9094025070,Vaishali,Card
+2023-06-22,SINV006434,Men Haircut - Regular,1,400,0,0,400,400,400,abe,9094025070,Rizwan,Card
+2023-06-22,SINV006435,Smoothening / Straightening - Loreal,1,100,0,0,100,100,100,srividhya,9962008991,Uma,Card
+2023-06-22,SINV006436,Smoothening / Straightening - Loreal,1,3700,0,0,3700,3700,3700,srividhya,9962008991,Uma,Cash
+2023-06-22,SINV006437,Layercut & Highlights,1,3500,0,0,3500,3500,3500,jemima,7904164070,Sidhant,Card
+2023-06-22,SINV006438,Threading - Eyebrow,1,50,0,0,50,50,50,madhu,9962166038,Vaishali,Card
+2023-06-22,SINV006439,Layercut,1,800,0,0,800,800,800,kousalya,7305543586,Sidhant,Card
+2023-06-22,SINV006440,Layercut & Highlights,1,1500,0,0,1500,1500,1500,kousalya,7305543586,Joy,Cash
+2023-06-22,SINV006441,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,sathya,8248140023,Rizwan,Card
+2023-06-22,SINV006442,Hair Wash,1,300,0,0,300,300,300,mumsha,7010465135,Uma,Cash
+2023-06-22,SINV006443,Men Haircut - Regular,1,250,0,0,250,250,250,dive,9500414867,Imran,Card
+2023-06-22,SINV006444,Kerasmooth Treatment,1,3500,0,0,3500,3500,3500,gayathri k,9940292556,Joy,Card
+2023-06-22,SINV006445,Men Haircut - Regular,1,400,0,0,400,400,400,shankan,9884980972,Imran,Cash
+2023-06-22,SINV006446,Hair Wash,1,350,0,0,350,350,350,vinothini,9043305174,Uma,Card
+2023-06-22,SINV006447,Threading - Eyebrow,1,50,0,0,50,50,50,nivia,9383466190,Uma,Card
+2023-06-21,SINV006448,Threading - Eyebrow,1,50,0,0,50,50,50,bhwneswari,8098467742,Uma,Cash
+2023-06-21,SINV006449,Layercut & Highlights,1,1500,0,0,1500,1500,1500,harini,9360735119,Sidhant,Card
+2023-06-21,SINV006450,Threading - Eyebrow,1,50,0,0,50,50,50,prashanthi,6303799615,Reshma,Card
+2023-06-21,SINV006451,Threading - Eyebrow,1,50,0,0,50,50,50,staffi,9176521245,Vaishali,Card
+2023-06-21,SINV006452,Men Haircut - Regular,1,150,0,0,150,150,150,vanjinathan,9940833850,Sidhant,Card
+2023-06-21,SINV006453,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,geeta,8148986914,Samjana,Card
+2023-06-21,SINV006454,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,nandhimi,7540055970,Reshma,Card
+2023-06-21,SINV006455,Layercut,1,850,0,0,850,850,850,svimalhi,8870671574,Sidhant,Card
+2023-06-21,SINV006456,keratin Treatment,1,4000,0,0,4000,4000,4000,nivya,9383466196,Samjana,Card
+2023-06-21,SINV006457,Men Haircut - Regular,1,400,0,0,400,400,400,joy,7200262753,Joy,Cash
+2023-06-20,SINV006458,Threading - Eyebrow,1,50,0,0,50,50,50,ali,6381249754,Vaishali,Card
+2023-06-20,SINV006459,Men Haircut - Regular,1,250,0,0,250,250,250,depak,9425604630,Imran,Cash
+2023-06-20,SINV006460,Men Haircut - Regular,1,400,0,0,400,400,400,harees,8870416987,Imran,Cash
+2023-06-20,SINV006461,Paraffin Pedicure,1,700,0,0,700,700,700,ali,6381249754,Vaishali,Cash
+2023-06-20,SINV006462,Men COMBO - 499,1,499,0,0,499,499,499,bhartkarshna,9360872254,Imran,Card
+2023-06-20,SINV006463,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,mumsha,7010465135,Joy,Card
+2023-06-20,SINV006464,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,vinothini,9043305174,Samjana,Card
+2023-06-20,SINV006465,Kerasmooth Treatment,1,3499,0,0,3499,3499,3499,sharmila,9360143228,Reshma,Card
+2023-06-19,SINV006466,Smoothening / Straightening - Loreal,1,3999,0,0,3999,3999,3999,parvithra,7397359459,Samjana,Cash
+2023-06-19,SINV006467,Smoothening / Straightening - Loreal,1,3999,0,0,3999,3999,3999,parvithra,7397359459,Reshma,Cash
+2023-06-19,SINV006468,Men Haircut - Regular,1,400,0,0,400,400,400,bimal,9788893855,Rizwan,Card
+2023-06-19,SINV006469,Beard Design,1,150,0,0,150,150,150,rahul,7010769963,Rizwan,Card
+2023-06-19,SINV006470,Beard Design,1,150,0,0,150,150,150,abbas,8489333432,Rizwan,Card
+2023-06-19,SINV006471,Layercut & Highlights,1,1500,0,0,1500,1500,1500,pavithra,9361265418,Reshma,Cash
+2023-06-19,SINV006472,Men Haircut - Regular,1,400,0,0,400,400,400,ashik,9042934535,Imran,Card
+2023-06-19,SINV006473,Layercut & Highlights,1,2500,0,0,2500,2500,2500,nisha,6374473563,Sidhant,Card
+2023-06-19,SINV006474,Men Haircut - Regular,1,250,0,0,250,250,250,raj,9791794440,Imran,Card
+2023-06-18,SINV006475,Keraboost Treatment,1,7000,0,0,7000,7000,7000,apurva,8210550392,Sidhant,Card
+2023-06-18,SINV006476,Threading - Eyebrow,1,50,0,0,50,50,50,abe,8754466480,Vaishali,Cash
+2023-06-18,SINV006477,Threading - Chin,1,40,0,0,40,40,40,abe,8754466480,Uma,Cash
+2023-06-18,SINV006478,Men COMBO - 499,1,499,0,0,499,499,499,rajesh,9840345196,Imran,Card
+2023-06-18,SINV006479,Threading - Eyebrow,1,50,0,0,50,50,50,NIRMALA,8072440720,Vaishali,Card
+2023-06-18,SINV006480,Threading - Eyebrow,1,50,0,0,50,50,50,vegnesh,8056000720,Uma,Card
+2023-06-18,SINV006481,Layercut & Highlights,1,1500,0,0,1500,1500,1500,ramya,8667401033,Sidhant,Cash
+2023-06-18,SINV006482,Layercut & Highlights,1,1500,0,0,1500,1500,1500,pariyamka,8339724347,Joy,Card
+2023-06-18,SINV006483,Layercut,1,800,0,0,800,800,800,nimali,6369055054,Reshma,Cash
+2023-06-18,SINV006484,Layercut & Highlights,1,1500,0,0,1500,1500,1500,bhucameswari,7530039453,Rizwan,Card
+2023-06-18,SINV006485,Layercut & Highlights,1,1499,0,0,1499,1499,1499,bharathi,6374894848,Reshma,Card
+2023-06-18,SINV006486,Layercut & Highlights,1,2600,0,0,2600,2600,2600,vaishnavi,8428834402,Samjana,Card
+2023-06-18,SINV006487,Smoothening / Straightening - Loreal,1,5000,0,0,5000,5000,5000,babana,7094778862,Rizwan,Cash
+2023-06-18,SINV006488,Layercut & Highlights,1,3000,0,0,3000,3000,3000,sanjitapriya,9790961398,Joy,Card
+2023-06-18,SINV006489,Paraffin Pedicure,1,500,0,0,500,500,500,pushpa,7548825589,Vaishali,Card
+2023-06-18,SINV006490,Keraboost Treatment,1,6000,0,0,6000,6000,6000,pushpa,7548825589,Reshma,Card
+2023-06-18,SINV006491,Threading - Eyebrow,1,50,0,0,50,50,50,snehitha,9514147884,Vaishali,Card
+2023-06-18,SINV006492,Layercut,1,800,0,0,800,800,800,snehitha,9514147884,Sidhant,Card
+2023-06-18,SINV006493,Kerasmooth Treatment,1,3850,0,0,3850,3850,3850,kamali,8667835957,Rizwan,Cash
+2023-06-18,SINV006494,Layercut,1,900,0,0,900,900,900,abe,9080147512,Reshma,Card
+2023-06-18,SINV006495,Layercut & Highlights,1,1500,0,0,1500,1500,1500,riya,9566142154,Sidhant,Cash
+2023-06-18,SINV006496,Layercut,1,600,0,0,600,600,600,priya,9677865532,Joy,Card
+2023-06-18,SINV006497,Threading - Eyebrow,1,100,0,0,100,100,100,aishwarya,9994768376,Uma,Card
+2023-06-18,SINV006498,Smoothening / Straightening - Loreal,1,5000,0,0,5000,5000,5000,aishwarya,9994768376,Joy,Card
+2023-06-18,SINV006499,Smoothening / Straightening - Matrix,1,2850,0,0,2850,2850,2850,deepa,9677253605,Samjana,Card
+2023-06-18,SINV006500,Beard Design,1,150,0,0,150,150,150,karthk,8610125861,Imran,Cash
+2023-06-18,SINV006501,Men Haircut - Regular,1,250,0,0,250,250,250,sivashankaren,861040225,Rizwan,Card
+2023-06-18,SINV006502,Paraffin Pedicure,1,450,0,0,450,450,450,aishwarya,8056019858,Vaishali,Cash
+2023-06-18,SINV006503,Layercut & Highlights,1,800,0,0,800,800,800,aishwarya,8056019858,Joy,Cash
+2023-06-18,SINV006504,Men Haircut - Regular,1,250,0,0,250,250,250,ali,6381249754,Imran,Cash
+2023-06-18,SINV006505,Men Haircut - Regular,1,250,0,0,250,250,250,Vijayalakshmi,9840270666,Sidhant,Card
+2023-06-17,SINV006506,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,suji,7338930189,Sidhant,Card
+2023-06-17,SINV006507,Facial - Fruit facial,1,1200,0,0,1200,1200,1200,RISHI,9087775598,Vaishali,Card
+2023-06-17,SINV006508,Threading - Eyebrow,1,50,0,0,50,50,50,satdha,9080506396,Uma,Card
+2023-06-17,SINV006509,keratin Treatment,1,4000,0,0,4000,4000,4000,kaeerttana,7010402699,Rizwan,Card
+2023-06-17,SINV006510,Men Haircut - Regular,1,250,0,0,250,250,250,raju,7702255177,Imran,Card
+2023-06-17,SINV006511,Men Combo 99,1,400,0,0,400,400,400,harini,8428655800,Imran,Card
+2023-06-17,SINV006512,Layercut & Highlights,1,1499,0,0,1499,1499,1499,harini,8428655800,Joy,Card
+2023-06-17,SINV006513,Threading - Eyebrow,1,50,0,0,50,50,50,debashish,9833479848,Vaishali,Cash
+2023-06-17,SINV006514,Men COMBO - 499,1,749,0,0,749,749,749,harini,7397226842,Imran,Card
+2023-06-17,SINV006515,Smoothening / Straightening - Loreal,1,3999,0,0,3999,3999,3999,harini,7397226842,Sidhant,Card
+2023-06-17,SINV006516,keratin Treatment,1,2800,0,0,2800,2800,2800,aarthi,9176383929,Samjana,Cash
+2023-06-17,SINV006517,Smoothening / Straightening - Loreal,1,3999,0,0,3999,3999,3999,elakiya,9941997369,Reshma,Card
+2023-06-17,SINV006518,Beard Design,1,150,0,0,150,150,150,SIVA,9620636144,Imran,Card
+2023-06-17,SINV006519,Men Haircut - Regular,1,250,0,0,250,250,250,SIVA,9620636144,Imran,Card
+2023-06-17,SINV006520,Layercut & Highlights,1,2500,0,0,2500,2500,2500,indjhumathi,9500171916,Joy,Card
+2023-06-17,SINV006521,Men Haircut - Regular,1,250,0,0,250,250,250,ali,6381249754,Imran,Card
+2023-06-16,SINV006522,Layercut & Highlights,1,2500,0,0,2500,2500,2500,nandhini,7200214548,Sidhant,Cash
+2023-06-16,SINV006523,Layercut,1,800,0,0,800,800,800,priya,8925210554,Reshma,Cash
+2023-06-16,SINV006524,Layercut,1,800,0,0,800,800,800,arthe,7200317180,Sidhant,Cash
+2023-06-16,SINV006525,package,1,500,0,0,500,500,500,satdha,9080506396,Uma,Card
+2023-06-16,SINV006526,Layercut,1,800,0,0,800,800,800,satdha,9080506396,Sidhant,Card
+2023-06-16,SINV006527,Waxing - Full Legs,1,990,0,0,990,990,990,sumithra,7358990643,Uma,Card
+2023-06-16,SINV006528,Layercut,1,800,0,0,800,800,800,sumithra,7358990643,Joy,Card
+2023-06-16,SINV006529,Massage - Head massage (wash) women,1,500,0,0,500,500,500,aaksh,7845737796,Imran,Card
+2023-06-16,SINV006530,Layercut,1,1001,0,0,1001,1001,1001,sumhmitha,8939061117,Samjana,Card
+2023-06-16,SINV006531,Smoothening / Straightening - Matrix,1,2999,0,0,2999,2999,2999,aishwarya,6382394712,Reshma,Cash
+2023-06-16,SINV006532,Layercut & Highlights,1,1499,0,0,1499,1499,1499,dhivya,9087705008,Joy,Cash
+2023-06-16,SINV006533,Layercut & Highlights,1,800,0,0,800,800,800,dhivya,9962121606,Sidhant,Cash
+2023-06-16,SINV006534,MATRIX SHAMPOO,1,2650,0,0,2650,2650,2650,RENUKA,7305498368,Rizwan,Cash
+2023-06-16,SINV006535,keratin Treatment,1,4000,0,0,4000,4000,4000,RENUKA,7305498368,Joy,Cash
+2023-06-16,SINV006536,Threading - Eyebrow,1,140,0,0,140,140,140,monisha,8072572434,Uma,Cash
+2023-06-15,SINV006537,Pedicure Regular,1,700,0,0,700,700,700,dhanaseeli,8148539113,Uma,Card
+2023-06-15,SINV006538,Facial - Shahnaz Facial,1,1000,0,0,1000,1000,1000,dhanaseeli,8148539113,Uma,Cash
+2023-06-15,SINV006539,Facial - Skin Lightening,1,3200,0,0,3200,3200,3200,KARTHIKA,6383606348,Vaishali,Card
+2023-06-15,SINV006540,Layercut & Highlights,1,1499,0,0,1499,1499,1499,priya,8925210554,Sidhant,Cash
+2023-06-15,SINV006541,Men Combo 1499,1,1299,0,0,1299,1299,1299,RISHI,9087775598,Imran,Card
+2023-06-14,SINV006542,DE-TAN,1,400,0,0,400,400,400,SEEMA,8110892118,Reshma,Card
+2023-06-14,SINV006543,Beard Design,1,150,0,0,150,150,150,anilesh,9566855950,Rizwan,Card
+2023-06-14,SINV006544,Layercut & Highlights,1,3000,0,0,3000,3000,3000,jeenath,6369468207,Sidhant,Card
+2023-06-14,SINV006545,Threading - Eyebrow,1,50,0,0,50,50,50,mary,9994108241,Uma,Cash
+2023-06-14,SINV006546,MATRIX SHAMPOO,1,1950,0,0,1950,1950,1950,deepaika,6382045232,Rizwan,Card
+2023-06-14,SINV006547,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,deepaika,6382045232,Reshma,Card
+2023-06-14,SINV006548,Men Haircut - Regular,1,250,0,0,250,250,250,kanna,8939664296,Rizwan,Card
+2023-06-14,SINV006549,Beard Design,1,150,0,0,150,150,150,Raja,9629685545,Joy,Cash
+2023-06-14,SINV006550,Men Haircut - Regular,1,400,0,0,400,400,400,vignesha,6379167188,Rizwan,Card
+2023-06-14,SINV006551,Keraboost Treatment,1,4000,0,0,4000,4000,4000,pramila,8248134228,Joy,Card
+2023-06-14,SINV006552,Keraboost Treatment,1,2000,0,0,2000,2000,2000,pramila,8248134228,Joy,Cash
+2023-06-14,SINV006553,Smoothening / Straightening - Loreal,1,4500,0,0,4500,4500,4500,pavithra,9025201402.,Sidhant,Card
+2023-06-14,SINV006554,Layercut,1,800,0,0,800,800,800,rajkumar,8089908512,Rizwan,Card
+2023-06-13,SINV006555,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,same,9500981955,Rizwan,Card
+2023-06-13,SINV006556,Layercut & Highlights,1,1499,0,0,1499,1499,1499,nandine,7806911843,Joy,Cash
+2023-06-13,SINV006557,Hair Wash,1,300,0,0,300,300,300,subi,7418664247,Samjana,Cash
+2023-06-13,SINV006558,Threading - Eyebrow,1,50,0,0,50,50,50,ramyaiv,9941295058,AIEN,Cash
+2023-06-12,SINV006559,Men Haircut - Regular,1,400,0,0,400,400,400,shave,9715062726,Sidhant,Card
+2023-06-12,SINV006560,Men Haircut - Regular,1,400,0,0,400,400,400,manoj,9092612221,Rizwan,Card
+2023-06-12,SINV006561,Threading - Eyebrow,1,50,0,0,50,50,50,VAIDI,8148498991,Uma,Card
+2023-06-12,SINV006562,Beard Design,1,150,0,0,150,150,150,same,9500981955,Imran,Card
+2023-06-12,SINV006563,Smoothening / Straightening - Loreal,1,3999,0,0,3999,3999,3999,kuilmozhi,9597249854,Samjana,Card
+2023-06-12,SINV006564,Threading - Eyebrow,1,50,0,0,50,50,50,rohini,8489921189,Uma,Cash
+2023-06-12,SINV006565,Men Haircut - Regular,1,300,0,0,300,300,300,rohini,8489921189,Sidhant,Cash
+2023-06-12,SINV006566,Women Combo 999,1,990,0,0,990,990,990,abi,9600498913,Uma,Card
+2023-06-12,SINV006567,Men Haircut - Regular,1,250,0,0,250,250,250,hari babu,9710692722,Imran,Cash
+2023-06-11,SINV006568,Layercut & Highlights,1,1200,0,0,1200,1200,1200,angel,7356904639,Rizwan,Card
+2023-06-11,SINV006569,Layercut & Highlights,1,800,0,0,800,800,800,angel,7356904639,Sidhant,Card
+2023-06-11,SINV006570,Layercut & Highlights,1,501,0,0,501,501,501,fahima,9043345345,Sidhant,Card
+2023-06-11,SINV006571,Layercut & Highlights,1,3000,0,0,3000,3000,3000,fahima,9043345345,Sidhant,Cash
+2023-06-11,SINV006572,Threading - Eyebrow,1,50,0,0,50,50,50,yamina,7639454387,Vaishali,Card
+2023-06-11,SINV006573,Layercut,1,800,0,0,800,800,800,selvakumari,9585153645,Joy,Card
+2023-06-11,SINV006574,Threading - Eyebrow,1,100,0,0,100,100,100,NIMISHA,7200189552,Vaishali,Card
+2023-06-11,SINV006575,Threading - Upperlip,1,40,0,0,40,40,40,alpna,9634015697,Uma,Card
+2023-06-11,SINV006576,Threading - Eyebrow,1,50,0,0,50,50,50,alpna,9634015697,Uma,Card
+2023-06-11,SINV006577,Threading - Eyebrow,1,50,0,0,50,50,50,Monisha,8807285749,Uma,Cash
+2023-06-11,SINV006578,Threading - Eyebrow,1,80,0,0,80,80,80,anaswar,8075566844,Vaishali,Card
+2023-06-11,SINV006579,Men Haircut - Regular,1,250,0,0,250,250,250,anaswar,8075566844,Rizwan,Card
+2023-06-11,SINV006580,Layercut & Highlights,1,1499,0,0,1499,1499,1499,priya,7810021312,Joy,Cash
+2023-06-11,SINV006581,Paraffin Pedicure,1,1000,0,0,1000,1000,1000,priya,7810021312,Vaishali,Cash
+2023-06-11,SINV006582,Facial - De-tan facial,1,4450,0,0,4450,4450,4450,priya,7810021312,Uma,Cash
+2023-06-11,SINV006583,Threading - Eyebrow,1,50,0,0,50,50,50,sadtya,8555085571,Uma,Card
+2023-06-11,SINV006584,Men Combo - 699,1,400,0,0,400,400,400,parthipan,8973454658,Imran,Card
+2023-06-11,SINV006585,Men COMBO - 499,1,650,0,0,650,650,650,moalaith,9524223416,Rizwan,Card
+2023-06-11,SINV006586,keratin Treatment,1,5500,0,0,5500,5500,5500,shruthi,9677744087,Sidhant,Card
+2023-06-11,SINV006587,Men Haircut - Regular,1,400,0,0,400,400,400,lakshminarayanm,6385683330,Imran,Card
+2023-06-11,SINV006588,keratin Treatment,1,3500,0,0,3500,3500,3500,dhanaseeli,8148539113,Rizwan,Cash
+2023-06-11,SINV006589,Hair Wash,1,300,0,0,300,300,300,henea levi,6380074047,Samjana,Card
+2023-06-11,SINV006590,Men Haircut - Regular,1,250,0,0,250,250,250,ASIF,9841114921,Joy,Card
+2023-06-11,SINV006591,keratin Treatment,1,4000,0,0,4000,4000,4000,radha,7010915331,Rizwan,Cash
+2023-06-11,SINV006592,Layercut & Highlights,1,1500,0,0,1500,1500,1500,varsha,7358538559,Sidhant,Card
+2023-06-11,SINV006593,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,subi,7418664247,Samjana,Cash
+2023-06-11,SINV006594,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,yuvasri,7538805326,Ludy,Card
+2023-06-11,SINV006595,Men COMBO - 499,1,499,0,0,499,499,499,priyadarshini,9710775504,Imran,Card
+2023-06-11,SINV006596,Layercut,1,850,0,0,850,850,850,priyadarshini,9710775504,Rizwan,Card
+2023-06-11,SINV006597,Men Haircut - Regular,1,250,0,0,250,250,250,madhu,9963779025,Imran,Card
+2023-06-11,SINV006598,Men Haircut - Regular,1,400,0,0,400,400,400,selvakumar,7373222693,Imran,Card
+2023-06-11,SINV006599,Layercut,1,800,0,0,800,800,800,sanskruti,9359473746,Joy,Card
+2023-06-11,SINV006600,Threading - Eyebrow,1,50,0,0,50,50,50,delphia,6385521100,Uma,Card
+2023-06-11,SINV006601,Hair Wash,1,300,0,0,300,300,300,sraj,6381683935,Ludy,Cash
+2023-06-11,SINV006602,Layercut,1,800,0,0,800,800,800,pooja,6374245783,Samjana,Card
+2023-06-11,SINV006603,Men Haircut - Regular,1,400,0,0,400,400,400,vipiu paudey,7208093022,Imran,Card
+2023-06-10,SINV006604,Facial - De-tan facial,1,1200,0,0,1200,1200,1200,ramesh,9962431318,Uma,Cash
+2023-06-10,SINV006605,keratin Treatment,1,4000,0,0,4000,4000,4000,ramesh,9962431318,Sidhant,Cash
+2023-06-10,SINV006606,Threading - Forehead,1,50,0,0,50,50,50,naha,8826998079,Uma,Card
+2023-06-10,SINV006607,Threading - Eyebrow,1,50,0,0,50,50,50,ramya,9865363760,Uma,Card
+2023-06-10,SINV006608,keratin Treatment,1,5030,0,0,5030,5030,5030,usha,7305623387,Rizwan,Card
+2023-06-10,SINV006609,Men Haircut - Regular,1,250,0,0,250,250,250,ravi,8248447164,Sidhant,Card
+2023-06-10,SINV006610,Men Haircut - Regular,1,250,0,0,250,250,250,ravi,8248447164,Joy,Card
+2023-06-10,SINV006611,Hair Wash,1,300,0,0,300,300,300,abi,9080022142,Joy,Cash
+2023-06-10,SINV006612,Threading - Eyebrow,1,50,0,0,50,50,50,gayathra,7396479513,Uma,Card
+2023-06-10,SINV006613,Layercut & Highlights,1,1000,0,0,1000,1000,1000,nishitha,6381296238,Ludy,Cash
+2023-06-10,SINV006614,Smoothening / Straightening - Loreal,1,5000,0,0,5000,5000,5000,nishitha,6381296238,Samjana,Card
+2023-06-10,SINV006615,Men Haircut - Regular,1,400,0,0,400,400,400,vasanth,9751130495,Imran,Card
+2023-06-10,SINV006616,Threading - Eyebrow,1,140,0,0,140,140,140,hema,8939252144,Uma,Card
+2023-06-10,SINV006617,Smoothening / Straightening - Loreal,1,5500,0,0,5500,5500,5500,abi,9600498913,KIM,Card
+2023-06-10,SINV006618,Men Combo 99,1,150,0,0,150,150,150,nandhina,7397262396,Rizwan,Card
+2023-06-10,SINV006619,Threading - Eyebrow,1,50,0,0,50,50,50,nandhina,7397262396,Uma,Card
+2023-06-10,SINV006620,Layercut,1,800,0,0,800,800,800,nandhina,7397262396,Sidhant,Card
+2023-06-10,SINV006621,Men Haircut - Regular,1,800,0,0,800,800,800,raj kumar,9042582390,Imran,Card
+2023-06-10,SINV006622,Threading - Eyebrow,1,50,0,0,50,50,50,rajkumar,8089908512,Uma,Cash
+2023-06-09,SINV006623,Beard Design,1,150,0,0,150,150,150,ashish,8142309811,Rizwan,Card
+2023-06-09,SINV006624,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,henea levi,6380074047,Sidhant,Card
+2023-06-09,SINV006625,Threading - Eyebrow,1,90,0,0,90,90,90,taade,8939726241,Uma,Card
+2023-06-09,SINV006626,Smoothening / Straightening - Loreal,1,3999,0,0,3999,3999,3999,taade,8939726241,Joy,Card
+2023-06-09,SINV006627,DE-TAN,1,400,0,0,400,400,400,asnsalkivel,9884911142,Imran,Card
+2023-06-09,SINV006628,Threading - Eyebrow,1,50,0,0,50,50,50,ratki,8788705460,Uma,Cash
+2023-06-09,SINV006629,Beard Design,1,150,0,0,150,150,150,anu,8281647017,Rizwan,Card
+2023-06-09,SINV006630,Facial - Wine Mild,1,1500,0,0,1500,1500,1500,monisha,8072572485,Uma,Card
+2023-06-08,SINV006631,Threading - Forehead,1,280,0,0,280,280,280,vaishau,9911349063,Vaishali,Card
+2023-06-08,SINV006632,Threading - Eyebrow,1,50,0,0,50,50,50,kalyaani,7569744366,Uma,Card
+2023-06-08,SINV006633,Facial - Fruit facial,1,1490,0,0,1490,1490,1490,divya,7708783383,Uma,Card
+2023-06-08,SINV006634,Layercut,1,800,0,0,800,800,800,divya,7708783383,Joy,Card
+2023-06-08,SINV006635,Layercut & Highlights,1,2500,0,0,2500,2500,2500,jenita,9003921020,Sidhant,Card
+2023-06-08,SINV006636,Threading - Chin,1,40,0,0,40,40,40,haretha,9600725222,Vaishali,Card
+2023-06-08,SINV006637,Threading - Eyebrow,1,50,0,0,50,50,50,haretha,9600725222,Vaishali,Card
+2023-06-08,SINV006638,Threading - Eyebrow,1,50,0,0,50,50,50,haretha,9600725222,Uma,Card
+2023-06-08,SINV006639,Threading - Eyebrow,1,50,0,0,50,50,50,srija,8754804862,Uma,Card
+2023-06-07,SINV006640,Hair Wash,1,350,0,0,350,350,350,saneema,7708229764,Rizwan,Card
+2023-06-07,SINV006641,Layercut,1,800,0,0,800,800,800,nivetha,9442570959,Joy,Card
+2023-06-07,SINV006642,Threading - Eyebrow,1,400,0,0,400,400,400,shenva,8608921738,Uma,Card
+2023-06-07,SINV006643,Threading - Eyebrow,1,50,0,0,50,50,50,swsiya,9150596482,Uma,Card
+2023-06-07,SINV006644,Men Haircut - Regular,1,250,0,0,250,250,250,kisan,9743892879,Sidhant,Card
+2023-06-07,SINV006645,Men Haircut - Regular,1,400,0,0,400,400,400,saravanakumar,7305384567,Rizwan,Card
+2023-06-07,SINV006646,Threading - Eyebrow,1,50,0,0,50,50,50,abinaya,9940281129,Uma,Card
+2023-06-07,SINV006647,Layercut,1,800,0,0,800,800,800,abinaya,9940281129,Joy,Card
+2023-06-07,SINV006648,Layercut,1,900,0,0,900,900,900,sayathsi,9895551391,Sidhant,Card
+2023-06-07,SINV006649,Men Haircut - Regular,1,400,0,0,400,400,400,sudhir,8555955887,Joy,Card
+2023-06-07,SINV006650,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,ramya,9865363760,Uma,Card
+2023-06-07,SINV006651,keratin Treatment,1,4000,0,0,4000,4000,4000,janani,6380989796,Samjana,Card
+2023-06-07,SINV006652,Men Haircut - Regular,1,400,0,0,400,400,400,sankari r,8610673405,Joy,Card
+2023-06-07,SINV006653,Facial - Golden Glow,1,1400,0,0,1400,1400,1400,sankari r,8610673405,Uma,Card
+2023-06-07,SINV006654,Layercut & Highlights,1,700,0,0,700,700,700,berlin,9969209251,Sidhant,Card
+2023-06-07,SINV006655,Men Haircut - Regular,1,400,0,0,400,400,400,satya,9912012812,Rizwan,Card
+2023-06-06,SINV006656,Threading - Eyebrow,1,50,0,0,50,50,50,sofiajaan,9447579510,Vaishali,Card
+2023-06-06,SINV006657,Hair spa - Loreal / Schwarzkopf - Upto shoulder,1,1000,0,0,1000,1000,1000,priya,7299559134,Vaishali,Card
+2023-06-06,SINV006658,package,1,3000,0,0,3000,3000,3000,priya,7299559134,Samjana,Card
+2023-06-06,SINV006659,DE-TAN,1,2000,0,0,2000,2000,2000,priya,7299559134,Rizwan,Card
+2023-06-06,SINV006660,Facial - Golden Glow,1,3000,0,0,3000,3000,3000,priya,7299559134,Ludy,Card
+2023-06-06,SINV006661,Facial - Golden Glow,1,2000,0,0,2000,2000,2000,priya,7299559134,Vaishali,Card
+2023-06-06,SINV006662,Keraboost Treatment,1,5999,0,0,5999,5999,5999,priya,7299559134,Rizwan,Card
+2023-06-06,SINV006663,Threading - Eyebrow,1,50,0,0,50,50,50,vishnu priya,7416137571,Vaishali,Card
+2023-06-06,SINV006664,Layercut,1,800,0,0,800,800,800,kalahari,7994332999,Joy,Card
+2023-06-06,SINV006665,Threading - Eyebrow,1,150,0,0,150,150,150,endu,9840289994,Vaishali,Cash
+2023-06-06,SINV006666,Facial - Vita Lift ( ANTI AGEING ),1,2000,0,0,2000,2000,2000,endu,9840289994,Vaishali,Cash
+2023-06-06,SINV006667,Layercut & Highlights,1,2500,0,0,2500,2500,2500,deepa,9940503763,Joy,Card
+2023-06-06,SINV006668,Threading - Eyebrow,1,50,0,0,50,50,50,VIJAYALAKSHMI,9789134405,Vaishali,Card
+2023-06-06,SINV006669,Men Haircut - Regular,1,400,0,0,400,400,400,thiremalai,9600080074,Imran,Cash
+2023-06-06,SINV006670,Layercut,1,800,0,0,800,800,800,berlin,9969209251,Rizwan,Card
+2023-06-05,SINV006671,Smoothening / Straightening - Matrix,1,3100,0,0,3100,3100,3100,abi,9080022142,Ludy,Card
+2023-06-05,SINV006672,Smoothening / Straightening - Matrix,1,2500,0,0,2500,2500,2500,keerthi,9626772473,Samjana,Cash
+2023-06-05,SINV006673,Men Haircut - Regular,1,250,0,0,250,250,250,velmurugan,7708760140,Rizwan,Card
+2023-06-05,SINV006674,Threading - Eyebrow,1,50,0,0,50,50,50,vijaya shanthi,9943273813,Uma,Card
+2023-06-05,SINV006675,Global Colour - Women - IGORA ROYAL,1,3050,0,0,3050,3050,3050,dharani,8870753437,Sidhant,Cash
+2023-06-05,SINV006676,Threading - Eyebrow,1,50,0,0,50,50,50,keerthama,9600979156,Uma,Card
+2023-06-05,SINV006677,Threading - Eyebrow,1,50,0,0,50,50,50,Sobha,9940446725,Uma,Cash
+2023-06-05,SINV006678,Threading - Eyebrow,1,50,0,0,50,50,50,durgadevi,9382207531,Uma,Cash
+2023-06-05,SINV006679,Threading - Eyebrow,1,50,0,0,50,50,50,koshalya,9790071058,Uma,Card
+2023-06-05,SINV006680,Smoothening / Straightening - Loreal,1,3000,0,0,3000,3000,3000,kaviya,8015037950,Rizwan,Cash
+2023-06-05,SINV006681,Facial - Aroma facial,1,1100,0,0,1100,1100,1100,naswana,9715503420,Uma,Card
+2023-06-05,SINV006682,Keraboost Treatment,1,5999,0,0,5999,5999,5999,kezia,9789979207,Sidhant,Card
+2023-06-05,SINV006683,Threading - Eyebrow,2,50,0,0,100,100,100,athini,7094998782,Uma,Card
+2023-06-05,SINV006684,Layercut,1,800,0,0,800,800,800,athini,7094998782,Ludy,Card
+2023-06-05,SINV006685,keratin Treatment,1,4000,0,0,4000,4000,4000,kavithanandhaag0pal,8122207559,Samjana,Cash
+2023-06-04,SINV006686,DE-TAN,1,1000,0,0,1000,1000,1000,abeek,8486820544,Rizwan,Card
+2023-06-04,SINV006687,DE-TAN,1,1000,0,0,1000,1000,1000,abeek,8486820544,Vaishali,Card
+2023-06-04,SINV006688,keratin Treatment,1,5000,0,0,5000,5000,5000,VIJAYALAKSHMI,9789134405,Rizwan,Card
+2023-06-04,SINV006689,Threading - Eyebrow,1,50,0,0,50,50,50,anusree s,9965845220,Vaishali,Card
+2023-06-04,SINV006690,Threading - Eyebrow,1,50,0,0,50,50,50,sneha,7259554181,Vaishali,Card
+2023-06-04,SINV006691,Layercut & Highlights,1,2500,0,0,2500,2500,2500,amini,8056283893,Samjana,Card
+2023-06-04,SINV006692,Layercut,1,800,0,0,800,800,800,hemalatha,9176727508,Samjana,Cash
+2023-06-04,SINV006693,Threading - Cheeks,1,50,0,0,50,50,50,kailash,7904437323,Vaishali,Card
+2023-06-04,SINV006694,keratin Treatment,1,5000,0,0,5000,5000,5000,poojitha,9080049454,Rizwan,Card
+2023-06-04,SINV006695,Layercut & Highlights,1,1499,0,0,1499,1499,1499,saralia,8220504009,Joy,Card
+2023-06-04,SINV006696,Layercut,1,700,0,0,700,700,700,rosmitha,9080936626,Joy,Card
+2023-06-04,SINV006697,Layercut,1,700,0,0,700,700,700,rosmitha,9080936626,Sidhant,Card
+2023-06-04,SINV006698,Layercut,1,800,0,0,800,800,800,theertha,8113907646,Sidhant,Card
+2023-06-04,SINV006699,Layercut & Highlights,1,2500,0,0,2500,2500,2500,anaswari,9778214841,Joy,Card
+2023-06-04,SINV006700,Smoothening / Straightening - Loreal,1,3999,0,0,3999,3999,3999,riya,8925285286,Samjana,Card
+2023-06-04,SINV006701,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,preethi,7200122888,KIM,Card
+2023-06-04,SINV006702,Men Haircut - Regular,1,300,0,0,300,300,300,sarnya,9566387344,Rizwan,Card
+2023-06-04,SINV006703,Men Haircut - Regular,1,200,0,0,200,200,200,sarnya,9566387344,Imran,Card
+2023-06-04,SINV006704,Men COMBO - 499,1,500,0,0,500,500,500,raja,9894644419,Imran,Cash
+2023-06-04,SINV006705,Beard Design,1,150,0,0,150,150,150,tejas,9952978916,Joy,Cash
+2023-06-04,SINV006706,Men Haircut - Regular,1,250,0,0,250,250,250,tejas,9952978916,Imran,Cash
+2023-06-04,SINV006707,Men Haircut - Regular,1,250,0,0,250,250,250,methi,9080574821,Imran,Card
+2023-06-03,SINV006708,Men Haircut - Regular,1,250,0,0,250,250,250,bharath,7806977246,Rizwan,Card
+2023-06-03,SINV006709,Layercut & Highlights,1,2500,0,0,2500,2500,2500,Logeshwari,9043401335,Rizwan,Card
+2023-06-03,SINV006710,Women Combo 999,1,1200,0,0,1200,1200,1200,jeenu,8903746395,Vaishali,Card
+2023-06-03,SINV006711,Threading - Eyebrow,1,50,0,0,50,50,50,jeenu,8903746395,Vaishali,Card
+2023-06-03,SINV006712,Layercut & Highlights,1,1499,0,0,1499,1499,1499,jeenu,8903746395,Joy,Card
+2023-06-03,SINV006713,Women Haircut,1,130,0,0,130,130,130,sherisha,9701827252,Uma,Card
+2023-06-03,SINV006714,Layercut,1,800,0,0,800,800,800,Preethi,9751805605,Joy,Cash
+2023-06-03,SINV006715,Smoothening / Straightening - Matrix,1,2799,0,0,2799,2799,2799,Raghave,9884285916,Uma,Card
+2023-06-03,SINV006716,Beard Design,1,150,0,0,150,150,150,siva,8220121695,Imran,Card
+2023-06-03,SINV006717,Men Haircut - Regular,1,400,0,0,400,400,400,siva,8220121695,Imran,Card
+2023-06-03,SINV006718,Threading - Eyebrow,1,90,0,0,90,90,90,amutha,7708912344,Uma,Cash
+2023-06-03,SINV006719,Layercut,1,800,0,0,800,800,800,banu,9791139468,KIM,Card
+2023-06-03,SINV006720,keratin Treatment,1,4500,0,0,4500,4500,4500,banu,9791139468,Ludy,Card
+2023-06-03,SINV006721,Layercut & Highlights,1,1499,0,0,1499,1499,1499,deepka,8056698122,Samjana,Card
+2023-06-03,SINV006722,KIDS CUT,1,500,0,0,500,500,500,amutha,7708912344,Rizwan,Cash
+2023-06-03,SINV006723,Keraboost Treatment,1,5999,0,0,5999,5999,5999,Munni,7640815058,Sidhant,Card
+2023-06-03,SINV006724,keratin Treatment,1,3999,0,0,3999,3999,3999,Nikila,8122835276,Rizwan,Card
+2023-06-03,SINV006725,Beard Design,1,150,0,0,150,150,150,Shiva,9788276228,Imran,Card
+2023-06-03,SINV006726,Men Haircut - Regular,1,250,0,0,250,250,250,Shiva,9788276228,Imran,Card
+2023-06-03,SINV006727,Layercut,1,799,0,0,799,799,799,Reshma,9566207072,Joy,Cash
+2023-06-03,SINV006728,Layercut,1,800,0,0,800,800,800,Archana,8778372626,Joy,Card
+2023-06-03,SINV006729,Hair spa - Loreal / Schwarzkopf - Upto Neck,1,1000,0,0,1000,1000,1000,thenmozhi,7397435054,KIM,Card
+2023-06-03,SINV006730,Hair spa - Loreal / Schwarzkopf - Mid waist,1,1000,0,0,1000,1000,1000,thenmozhi,7397435054,Vaishali,Cash
+2023-06-03,SINV006731,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,kaviya,9003282755,Uma,Card
+2023-06-03,SINV006732,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,vishnu priya,7416137571,KIM,Card
+2023-06-03,SINV006733,Layercut & Highlights,1,3500,0,0,3500,3500,3500,ashama,9363272502,Joy,Card
+2023-06-03,SINV006734,Layercut & Highlights,1,3500,0,0,3500,3500,3500,ashama,9363272502,Sidhant,Card
+2023-06-03,SINV006735,Layercut,1,800,0,0,800,800,800,mroze,8333867570,Samjana,Card
+2023-06-03,SINV006736,MATRIX SHAMPOO,1,2700,0,0,2700,2700,2700,nisha,8925622823,Rizwan,Card
+2023-06-03,SINV006737,Smoothening / Straightening - Matrix,1,2800,0,0,2800,2800,2800,Saranaya,8667885730,Ludy,Cash
+2023-06-03,SINV006738,Beard Design,1,150,0,0,150,150,150,jeran,8754971338,Imran,Card
+2023-06-03,SINV006739,Men COMBO - 499,1,500,0,0,500,500,500,"vijay,r",7904047156,Imran,Card
+2023-06-02,SINV006740,Threading - Eyebrow,1,50,0,0,50,50,50,tejashwini,9538938307,Vaishali,Card
+2023-06-02,SINV006741,MATRIX SHAMPOO,1,1235,0,0,1235,1235,1235,angel,8925459266,Rizwan,Cash
+2023-06-02,SINV006742,Men Haircut - Regular,1,250,0,0,250,250,250,ali,6381249754,Sidhant,Card
+2023-06-02,SINV006743,keratin Treatment,1,2799,0,0,2799,2799,2799,Jebi,9943394303,Sidhant,Card
+2023-06-02,SINV006744,keratin Treatment,1,4000,0,0,4000,4000,4000,nisha,8925622823,Joy,Card
+2023-06-02,SINV006745,Layercut,1,800,0,0,800,800,800,mubeen,951443637,Sidhant,Card
+2023-06-02,SINV006746,Layercut,1,800,0,0,800,800,800,migitha,8148614503,Sidhant,Card
+2023-06-02,SINV006747,Beard Design,1,150,0,0,150,150,150,AANAND,8124522795,Imran,Card
+2023-06-02,SINV006748,Men Haircut - Regular,1,250,0,0,250,250,250,AANAND,8124522795,Joy,Card
+2023-06-01,SINV006749,Smoothening / Straightening - Matrix,1,800,0,0,800,800,800,larcil,8428710734,Joy,Card
+2023-06-01,SINV006750,Hair spa - Loreal / Schwarzkopf - Below Waist,1,1700,0,0,1700,1700,1700,vignesh,7299787879,Rizwan,Card
+2023-06-01,SINV006751,Hair Wash,1,300,0,0,300,300,300,narmada,8610648308,Sidhant,Card
+2023-06-01,SINV006752,Threading - Eyebrow,1,99,0,0,99,99,99,ardhi,8189900752,Vaishali,Cash
+2023-06-01,SINV006753,Layercut,1,1000,0,0,1000,1000,1000,harsihitha,7780577724,Sidhant,Card
+2023-06-01,SINV006754,Men Haircut - Regular,1,200,0,0,200,200,200,sashrut,9121488539,Rizwan,Card
+2023-06-01,SINV006755,Men Haircut - Regular,1,400,0,0,400,400,400,swapnla,7829599487,Joy,Cash
+2023-06-01,SINV006756,Smoothening / Straightening - Loreal,1,4000,0,0,4000,4000,4000,pavithra,9600588283,Sidhant,Card
+2023-06-01,SINV006757,Keraboost Treatment,1,6000,0,0,6000,6000,6000,thangam,8610516894,KIM,Card
+2023-06-01,SINV006758,Smoothening / Straightening - Matrix,1,2850,0,0,2850,2850,2850,shilpa,6382780868,Uma,Cash
+2023-06-01,SINV006759,Threading - Eyebrow,1,50,0,0,50,50,50,jaya,6374723879,Vaishali,Card
+2023-06-01,SINV006760,Threading - Chin,1,40,0,0,40,40,40,sandu,6383475021,Rizwan,Cash
+2023-06-01,SINV006761,Threading - Eyebrow,1,50,0,0,50,50,50,sandu,6383475021,Vaishali,Cash
+2023-06-01,SINV006762,Smoothening / Straightening - Matrix,1,3500,0,0,3500,3500,3500,kalpika,8667076837,Joy,Card
+2023-06-01,SINV006763,keratin Treatment,1,4500,0,0,4500,4500,4500,anu,9884348330,Rizwan,Card
+2023-06-01,SINV006764,Global Colour - Men- Ammonia Free,1,1200,0,0,1200,1200,1200,mirackla,9952554274,Sidhant,Card
+2023-06-01,SINV006765,Men Haircut - Regular,1,250,0,0,250,250,250,Sanjiv,9791279771,Sidhant,Cash
+2023-06-01,SINV006766,Hair Wash,1,200,0,0,200,200,200,ali,6381249754,Uma,Cash
+2023-06-01,SINV006767,Beard Design,1,150,0,0,150,150,150,fayas,9976033878,Rizwan,Card
