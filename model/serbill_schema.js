@@ -4,6 +4,7 @@ const servicebillSchema = new mongoose.Schema({
     invoice_no:String,
     customer_name:String,
     customer_phone:String,
+    gender:String,
     service_details:[{
    
         service_name: {

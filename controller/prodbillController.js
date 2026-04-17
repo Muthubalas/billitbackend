@@ -27,6 +27,7 @@ const storeProdbill = async (req,res) => {
     const invoice_no = req.body.invoice_no;
     const customer_name = req.body.customer_name;
     const customer_phone = req.body.customer_phone;
+    const  gender=req.body.gender;
     const product_details = req.body.product_details;
     const payment_mode = req.body.payment_mode;
     const sub_total = req.body.sub_total;
@@ -78,6 +79,7 @@ const storeProdbill = async (req,res) => {
             payment_mode,
             sub_total,
             gst,
+             gender,
             total,
             date,
           	cash_amount,
@@ -92,8 +94,10 @@ const storeProdbill = async (req,res) => {
 
         });
 
+
         
     } catch (error) {
+        console.error(error); 
         res
             .status(500)
             .json({ message: error })
@@ -125,6 +129,7 @@ const updateProdbill = async (req,res) => {
     const invoice_no = req.body.invoice_no;
     const customer_name = req.body.customer_name;
     const customer_phone = req.body.customer_phone;
+    const  gender=req.body.gender;
     const product_details = req.body.product_details;
     const payment_mode = req.body.payment_mode;
     const sub_total = req.body.sub_total;
@@ -146,6 +151,7 @@ const updateProdbill = async (req,res) => {
             payment_mode,
             sub_total,
             gst,
+            gender,
             total,
             date,
             cash_amount,
@@ -247,7 +253,9 @@ const Prodsearch = async (req,res)=>{
       if (queryParams.payment_mode) {
         query.payment_mode = queryParams.payment_mode;
       }
-  
+    if (queryParams.gender) {
+        query.gender = queryParams.gender;
+      }
       return query;
     }
   
@@ -272,6 +280,7 @@ const Pdfgenerate = async (req, res) => {
     const invoice_no = req.query.invoice_no;
     const customer_name = req.query.customer_name;
     const customer_phone = req.query.customer_phone;
+     const gender = req.query.gender;
     const product_details = req.query.product_details; // Assuming this is an array of product details
     let payment_mode = req.query.payment_mode;
     const sub_total = req.query.sub_total;

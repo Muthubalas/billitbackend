@@ -25,6 +25,7 @@ const storeSerbill = async (req,res) => {
     //var date=new Date()
     const invoice_no = req.body.invoice_no;
     const customer_name = req.body.customer_name;
+    const  gender=req.body.gender;
     const customer_phone = req.body.customer_phone;
     const service_details = req.body.service_details;
     const payment_mode = req.body.payment_mode;
@@ -44,6 +45,7 @@ const storeSerbill = async (req,res) => {
             service_details,
             payment_mode,
             sub_total,
+            gender,
             gst,
             total,
             date,
@@ -89,6 +91,7 @@ const updateSerbill = async (req,res) => {
     const invoice_no = req.body.invoice_no;
     const customer_name = req.body.customer_name;
     const customer_phone = req.body.customer_phone;
+    const  gender=req.body.gender;
     const service_details = req.body.service_details;
     const payment_mode = req.body.payment_mode;
     const sub_total = req.body.sub_total;
@@ -110,6 +113,7 @@ const updateSerbill = async (req,res) => {
             payment_mode,
             sub_total,
             gst,
+            gender,
             total,
             date,
           	cash_amount,
@@ -243,7 +247,9 @@ const Servsearch = async (req, res) => {
       if (queryParams.payment_mode) {
         query.payment_mode = queryParams.payment_mode;
       }
-  
+   if (queryParams.gender) {
+        query.gender = queryParams.gender;
+      }
       return query;
     }
   
@@ -291,6 +297,7 @@ const Pdfgenerate = async (req, res) => {
     const invoice_no = req.query.invoice_no;
   const customer_name = req.query.customer_name;
   const customer_phone = req.query.customer_phone;
+    const gender = req.query.gender;
   let service_details = req.query.service_details; // Assuming this is an array of service details
   let payment_mode = req.query.payment_mode;
   const sub_total = req.query.sub_total;

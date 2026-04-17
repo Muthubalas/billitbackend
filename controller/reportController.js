@@ -10,7 +10,7 @@ const CustomerSchema = require("../model/customer_schema");
 const Totalreport = async (req, res) => {
   try {
     let page = parseInt(req.query.page) || 1;
-    let limit = parseInt(req.query.limit) || 50;
+    let limit = parseInt(req.query.limit) || 20;
     let skip = (page - 1) * limit;
     let filters = {};
 
@@ -42,7 +42,10 @@ const Totalreport = async (req, res) => {
       filters.customer_phone = { $regex: req.query.customer_phone, $options: "i" };
       ignorePagination = true;
     }
-   
+   if (req.query.gender) {
+  filters.gender = { $regex: `^${req.query.gender}$`, $options: "i" };
+  ignorePagination = true;
+}
 
     // Date filters
     if (req.query.startDate && req.query.endDate) {

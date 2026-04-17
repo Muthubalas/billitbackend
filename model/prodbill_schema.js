@@ -4,6 +4,7 @@ const productbillSchema = new mongoose.Schema({
     invoice_no:String,
     customer_name:String,
     customer_phone:String,
+     gender:String,
     product_details:[{
 
         Product_name: {
