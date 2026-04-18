@@ -13,17 +13,58 @@ const Totalreport = async (req, res) => {
     let limit = parseInt(req.query.limit) || 20;
     let skip = (page - 1) * limit;
     let filters = {};
+const calculateSummary = (data) => {
+  let upi = 0;
+  let cash = 0;
+  let card = 0;
+  let total = 0;
 
-    let ignorePagination = false; // Flag to skip pagination when filters exist
+  data.forEach(item => {
+    const amount = parseFloat(item.total) || 0;
+    total += amount;
+
+    const mode = (item.payment_mode || '').toLowerCase();
+
+    if (mode === 'upi') {
+      upi += amount;
+    } 
+    else if (mode === 'cash') {
+      cash += amount;
+    } 
+    else if (mode === 'card') {
+      card += amount;
+    } 
+    else if (mode === 'cash and upi') {
+
+      const cashPart = parseFloat(item.cash_amount) || 0;
+      const upiPart = parseFloat(item.UPI_amount) || 0;
+
+      cash += cashPart;
+      upi += upiPart;
+    }
+  });
+
+  return {
+    count: data.length,
+    upi,
+    cash,
+    card,
+    total
+  };
+};
+    // Flag to skip pagination when filters exist
 
     // Text filters
     if (req.query.customer_name) {
       filters.customer_name = { $regex: req.query.customer_name, $options: "i" };
-      ignorePagination = true;
+    
     }
     if (req.query.invoice_no) {
-      filters.invoice_no = { $regex: req.query.invoice_no, $options: "i" };
-      ignorePagination = true;
+      filters.invoice_no = { 
+  $regex: `^${req.query.invoice_no}$`, 
+  $options: "i" 
+};
+    
     }
    if (req.query.payment_mode) {
   const paymode = req.query.payment_mode.toLowerCase();
@@ -31,20 +72,20 @@ const Totalreport = async (req, res) => {
   // Match exact value case-insensitive using regex ^...$ with "i" option
   filters.payment_mode = { $regex: `^${paymode}$`, $options: "i" };
 
-  ignorePagination = true;
+
 }
 
     if (req.query.membership_no) {
       filters.membership_no = { $regex: req.query.membership_no, $options: "i" };
-      ignorePagination = true;
+    
     }
        if (req.query.customer_phone) {
       filters.customer_phone = { $regex: req.query.customer_phone, $options: "i" };
-      ignorePagination = true;
+    
     }
    if (req.query.gender) {
   filters.gender = { $regex: `^${req.query.gender}$`, $options: "i" };
-  ignorePagination = true;
+
 }
 
     // Date filters
@@ -53,37 +94,41 @@ const Totalreport = async (req, res) => {
         $gte: new Date(req.query.startDate + "T00:00:00Z"),
         $lte: new Date(req.query.endDate + "T23:59:59Z")
       };
-      ignorePagination = true;
+    
     } 
     else if (req.query.date) {
       const startOfDay = new Date(req.query.date + "T00:00:00Z");
       const endOfDay = new Date(req.query.date + "T23:59:59Z");
       filters.createdAt = { $gte: startOfDay, $lte: endOfDay };
-      ignorePagination = true;
+    
     }
 const invoiceType = req.query.invoiceType ? req.query.invoiceType.toLowerCase() : null;
 
     if (invoiceType === "service") {
       const services = await ServiceBillingSchema.find(filters).sort({ createdAt: -1 });
       const totalCount = services.length;
-      const resultsToSend = ignorePagination ? services : services.slice(skip, skip + limit);
+      const summary = calculateSummary(services);
+     const resultsToSend = services.slice(skip, skip + limit);
 
       return res.json({
         data: resultsToSend,
         totalCount,
-        totalPages: ignorePagination ? 1 : Math.ceil(totalCount / limit),
-        currentPage: ignorePagination ? 1 : page,
+        totalPages: Math.ceil(totalCount / limit),
+currentPage: page,
+summary
       });
     } else if (invoiceType === "product") {
       const products = await ProductbillingSchema.find(filters).sort({ createdAt: -1 });
       const totalCount = products.length;
-      const resultsToSend = ignorePagination ? products : products.slice(skip, skip + limit);
+      const summary = calculateSummary(products);
+     const resultsToSend = products.slice(skip, skip + limit);
 
       return res.json({
         data: resultsToSend,
         totalCount,
-        totalPages: ignorePagination ? 1 : Math.ceil(totalCount / limit),
-        currentPage: ignorePagination ? 1 : page,
+        totalPages: Math.ceil(totalCount / limit),
+currentPage: page,
+summary
       });
     } else {
     // Fetch all matching data
@@ -97,19 +142,17 @@ const invoiceType = req.query.invoiceType ? req.query.invoiceType.toLowerCase() 
       .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
 
     const totalCount = allResults.length;
-
+const summary = calculateSummary(allResults);
     // Apply pagination only if no filters
  ;
-      let resultsToSend = allResults;
-    if (!ignorePagination) {
-      resultsToSend = allResults.slice(skip, skip + limit);
-    }
+     let resultsToSend = allResults.slice(skip, skip + limit);
 
     res.json({
       data: resultsToSend,
       totalCount,
-      totalPages: ignorePagination ? 1 : Math.ceil(totalCount / limit),
-      currentPage: ignorePagination ? 1 : page
+      totalPages: Math.ceil(totalCount / limit),
+currentPage: page,
+summary
     });
   }
   } catch (err) {
