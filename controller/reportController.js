@@ -12,6 +12,7 @@ const Totalreport = async (req, res) => {
     let page = parseInt(req.query.page) || 1;
     let limit = parseInt(req.query.limit) || 20;
     let skip = (page - 1) * limit;
+    const isExport = req.query.all === "true";
     let filters = {};
 const calculateSummary = (data) => {
   let upi = 0;
@@ -87,7 +88,22 @@ const calculateSummary = (data) => {
   filters.gender = { $regex: `^${req.query.gender}$`, $options: "i" };
 
 }
-
+if (req.query.staffname) {
+  filters.$or = [
+    {
+      "product_details.staffname": {
+        $regex: `^${req.query.staffname}`,
+        $options: "i"
+      }
+    },
+    {
+      "service_details.staffname": {
+        $regex: `^${req.query.staffname}`,
+        $options: "i"
+      }
+    }
+  ];
+}
     // Date filters
     if (req.query.startDate && req.query.endDate) {
       filters.createdAt = {
@@ -108,7 +124,10 @@ const invoiceType = req.query.invoiceType ? req.query.invoiceType.toLowerCase() 
       const services = await ServiceBillingSchema.find(filters).sort({ createdAt: -1 });
       const totalCount = services.length;
       const summary = calculateSummary(services);
-     const resultsToSend = services.slice(skip, skip + limit);
+    //  const resultsToSend = services.slice(skip, skip + limit);
+    const resultsToSend = isExport
+  ? services
+  : services.slice(skip, skip + limit);
 
       return res.json({
         data: resultsToSend,
@@ -121,7 +140,10 @@ summary
       const products = await ProductbillingSchema.find(filters).sort({ createdAt: -1 });
       const totalCount = products.length;
       const summary = calculateSummary(products);
-     const resultsToSend = products.slice(skip, skip + limit);
+    //  const resultsToSend = products.slice(skip, skip + limit);
+    const resultsToSend = isExport
+  ? products
+  : products.slice(skip, skip + limit);
 
       return res.json({
         data: resultsToSend,
@@ -145,13 +167,16 @@ summary
 const summary = calculateSummary(allResults);
     // Apply pagination only if no filters
  ;
-     let resultsToSend = allResults.slice(skip, skip + limit);
+    //  let resultsToSend = allResults.slice(skip, skip + limit);
+    let resultsToSend = isExport ? allResults : allResults.slice(skip, skip + limit);
 
     res.json({
       data: resultsToSend,
       totalCount,
-      totalPages: Math.ceil(totalCount / limit),
-currentPage: page,
+       totalPages: isExport ? 1 : Math.ceil(totalCount / limit),
+  currentPage: isExport ? 1 : page,
+//       totalPages: Math.ceil(totalCount / limit),
+// currentPage: page,
 summary
     });
   }
