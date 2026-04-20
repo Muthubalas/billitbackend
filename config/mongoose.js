@@ -16,8 +16,10 @@ const dbURL="mongodb+srv://muthubalarmedia1123:marvelomr@cluster0.pgdzvee.mongod
 mongoose.connect(dbURL,{
     
 })
-.then(()=>{
+.then(async ()=>{
     console.log("db connected");
+     await mongoose.connection.syncIndexes();
+    console.log("Indexes synced");
 })
 .catch((error)=>{
     console.log(error)

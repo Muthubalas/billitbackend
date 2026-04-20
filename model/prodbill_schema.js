@@ -40,12 +40,12 @@ const productbillSchema = new mongoose.Schema({
         }
       }],
     payment_mode:String,
-    sub_total:String,
-    gst:String,
-    total:String,
-    date:String,
-    cash_amount:String,
-    UPI_amount:String,
+    sub_total:Number,
+    gst:Number,
+    total:Number,
+    date:Date,
+    cash_amount:Number,
+    UPI_amount:Number,
     membership_no:String,
     createdAt: { 
         type: Date, 
@@ -54,7 +54,11 @@ const productbillSchema = new mongoose.Schema({
   }
 , { collection: 'productbills' });
 
-productbillSchema.index({ date: 1 });
-productbillSchema.index({ date: 1, invoice_no: 1, customer_name: 1, payment_mode: 1 });
+productbillSchema.index({ invoice_no: 1 });
+productbillSchema.index({ payment_mode: 1, createdAt: -1 });
+productbillSchema.index({ createdAt: -1 });
+productbillSchema.index({ customer_phone: 1 });
+productbillSchema.index({ membership_no: 1 });
+productbillSchema.index({ "product_details.staffname": 1 });
 
 module.exports = mongoose.model('ProductBilling', productbillSchema, 'productbills');
