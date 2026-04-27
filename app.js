@@ -162,11 +162,12 @@ exp.get("/total-no-sale",dashboardController.TotalSale);
 const ReportController = require("./controller/reportController");
 
 exp.get("/total-report",ReportController.Totalreport);
+exp.get("/total-reports",ReportController.Totalreport);
 
 exp.get("/daywise-report",ReportController.DaywiseReport);
 
 exp.get("/monthwise-report",ReportController.Monthwisereport);
-
+exp.get("/years", ReportController.GetAvailableYears);
 
 
 
