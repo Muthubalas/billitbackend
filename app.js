@@ -168,9 +168,9 @@ exp.get("/daywise-report",ReportController.DaywiseReport);
 
 exp.get("/monthwise-report",ReportController.Monthwisereport);
 exp.get("/years", ReportController.GetAvailableYears);
-
-
-
+exp.get("/top-services",ReportController.TopServices);
+exp.get("/top-products",ReportController.TopProducts);
+exp.get("/gender-sale",ReportController.ServiceGenderSales);
 
 
 

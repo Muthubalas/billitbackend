@@ -384,70 +384,104 @@ const GetAvailableYears = async (req, res) => {
   }
 };
 
-// const Monthwisereport = async (req, res) => {
-//   const year = req.query.year;
-//   console.log('Received year:', year);
 
-// try {
-//   // Validate the year format (four digits)
-//   const isValidYear = /^\d{4}$/.test(year);
+const TopServices = async (req, res) => {
+  try {
+    const data = await ServiceBillingSchema.aggregate([
+      { $unwind: "$service_details" },
+      {
+        $group: {
+          _id: "$service_details.service_name",
+          totalAmount: {
+            $sum: { $toDouble: "$service_details.amount" }
+          },
+          count: { $sum: 1 }
+        }
+      },
+      { $sort: { totalAmount: -1 } },
+      { $limit: 10 }
+    ]);
 
-//   if (!isValidYear) {
-//     throw new Error('Invalid year format. Please provide a valid four-digit year.');
-//   }
-
-//   // Parse the year as an integer
-//   const parsedYear = parseInt(year, 10);
-
-//   // Check if the parsed year is a valid number
-//   if (isNaN(parsedYear)) {
-//     throw new Error('Invalid year. Please provide a valid numeric value.');
-//   }
-
-//   // Calculate the start and end dates for the entire year
-//   const startDate = new Date(`${parsedYear}-01-01T00:00:00.000Z`);
-//   const endDate = new Date(`${parsedYear + 1}-01-01T00:00:00.000Z`);
-  
-        
-//         // Construct the start and end date of the year
-//        // const startDate = new Date(year, 0, 1); // January 1st
-//        // const endDate = new Date(year, 11, 31, 23, 59, 59);
-
-// const TotalServices = await ServiceBillingSchema.find({
-//   createdAt: {
-//     $gte: startDate,
-//     $lt: endDate
-//   }
-// }).sort({ createdAt: -1 });
-
-// const TotalProducts = await ProductbillingSchema.find({
-//   createdAt: {
-//     $gte: startDate,
-//     $lt: endDate
-//   }
-// }).sort({ createdAt: -1 });
-
-//   // Combine and sort the results from both schemas
-//   const final = [...TotalServices, ...TotalProducts];
-
-//   const sortedArray = final.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
-
-//   res.status(200).json(sortedArray);
-// } catch (error) {
-//   res.status(400).json({ error: error.message });
-// }
+    res.json(data);
+  } catch (err) {
+    res.status(500).json({ error: err.message });
 
 
 
+  }
+};
+const TopProducts = async (req, res) => {
+  try {
+    const data = await ProductbillingSchema.aggregate([
+      { $unwind: "$product_details" },
+      {
+        $group: {
+          _id: "$product_details.Product_name",
+          totalAmount: {
+            $sum: { $toDouble: "$product_details.amount" }
+          },
+          count: { $sum: 1 }
+        }
+      },
+      { $sort: { totalAmount: -1 } },
+      { $limit: 10 }
+    ]);
 
-// }
+    res.json(data);
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+};
+const ServiceGenderSales = async (req, res) => {
+  try {
+
+    const data = await ServiceBillingSchema.aggregate([
+      {
+        $unwind: "$service_details"
+      },
+      {
+        $group: {
+          _id: {
+            $toLower: {
+              $ifNull: ["$service_details.service_gender", "unknown"]
+            }
+          },
+          totalAmount: {
+            $sum: {
+              $toDouble: {
+                $ifNull: ["$service_details.amount", 0]
+              }
+            }
+          },
+          count: { $sum: 1 }
+        }
+      },
+      {
+        $project: {
+          gender: "$_id",
+          totalAmount: 1,
+          count: 1,
+          _id: 0
+        }
+      }
+    ]);
+
+    res.status(200).json(data);
+
+  } catch (error) {
+    res.status(500).json({ error: error.message });
+  }
+};
 
 
 module.exports = {
   Totalreport,
   DaywiseReport,
   Monthwisereport,
-  GetAvailableYears
+  GetAvailableYears,
+ TopServices,
+ TopProducts,
+ ServiceGenderSales
 };
 
 
