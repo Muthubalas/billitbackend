@@ -55,8 +55,8 @@ const productbillSchema = new mongoose.Schema({
 , { collection: 'productbills' });
 
 productbillSchema.index({ invoice_no: 1 });
-productbillSchema.index({ payment_mode: 1, createdAt: -1 });
-productbillSchema.index({ createdAt: -1 });
+productbillSchema.index({ payment_mode: 1, date: -1 });
+productbillSchema.index({ date: -1 });
 productbillSchema.index({ customer_phone: 1 });
 productbillSchema.index({ membership_no: 1 });
 productbillSchema.index({ "product_details.staffname": 1 });

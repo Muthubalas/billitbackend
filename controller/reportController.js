@@ -231,6 +231,7 @@ const DaywiseReport = async (req, res) => {
     let productTotal = 0;
 
     services.forEach(item => {
+      
       serviceTotal += parseFloat(item.total || 0);
     });
 
